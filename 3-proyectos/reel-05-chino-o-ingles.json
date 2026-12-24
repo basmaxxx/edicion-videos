@@ -1,0 +1,16 @@
+{
+ "estilo": "dinamico", "caida": 6, "portada": 1.1,
+ "copy": "¿MG es una marca inglesa o china? Las dos cosas.\n\nNació en Oxford, Inglaterra, y toma 1924 como su año de origen. MG viene de Morris Garages, la concesionaria de Oxford donde empezó todo. Hoy es parte del grupo chino SAIC, fabrica principalmente en China y tiene un estudio de diseño en Londres.\n\nMandáselo al que siempre discute de autos.\n¿Vos qué decías?\n\nImágenes ilustrativas.\n\n#MG #MorrisGarages #AutosHibridos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "banderas", "pulsos": 3, "corte": "zoom", "texto": "*¿MG_ES*|*INGLÉS*|*O_CHINO?*", "tam": [230, 300, 300], "y": 900, "paso": 0.5, "guion": "¿MG es inglés o chino?"},
+  {"fondo": "oscuro", "pulsos": 2, "corte": "golpe", "logo": true, "logo_y": 640, "logo_tam": 520, "texto": "ELEGÍ|*UNA*", "tam": [230, 300], "y": 1175, "paso": 0.5, "guion": "Elegí una."},
+  {"fondo": "oscuro", "pulsos": 1, "corte": "zoom", "texto": "¿YA ESTÁ?", "tam": 290, "y": 880},
+  {"fondo": "antiguo", "pulsos": 3, "corte": "golpe", "texto": "*1924*|OXFORD,|INGLATERRA", "tam": [440, 210, 210], "y": 840, "paso": 0.5, "guion": "Nació en Oxford, Inglaterra."},
+  {"fondo": "rojo", "pulsos": 3, "corte": "latigo", "texto": "MG ES|*MORRIS*|*GARAGES*", "tam": [220, 300, 300], "y": 760, "paso": 0.25, "chico": "de ahí viene el nombre", "chico_tam": 82, "chico_entra": 1, "chico_y": 1235, "guion": "MG es Morris Garages."},
+  {"fondo": "londres", "pulsos": 4, "corte": "latigo_v", "texto": "CON ESTUDIO|DE DISEÑO|*EN LONDRES*", "tam": [200, 200, 230], "y": 1230, "paso": 0.25, "guion": "Y tiene un estudio de diseño en Londres."},
+  {"fondo": "china", "pulsos": 3, "corte": "golpe", "texto": "*¿Y CHINA?*|*TAMBIÉN*", "tam": [240, 300], "y": 700, "paso": 0.5, "legal": "La marca pertenece al grupo SAIC, de China,\ndonde se fabrica la mayoría de sus autos.", "guion": "¿Y china? También: es del grupo SAIC."},
+  {"fondo": "banderas", "pulsos": 3, "corte": "golpe", "texto": "*¡LAS_DOS!*", "tam": 380, "y": 920, "guion": "Las dos."},
+  {"fondo": "ruta", "pulsos": 3, "corte": "latigo", "vel": 1.8, "texto": "100 AÑOS|*DE HISTORIA*", "tam": [340, 240], "y": 620, "paso": 0.25, "guion": "Con cien años de historia."},
+  {"fondo": "oscuro", "pulsos": 5, "corte": "latigo", "texto": "MANDÁSELO AL|QUE *DISCUTE*|*DE AUTOS*", "tam": [190, 200, 240], "y": 760, "paso": 0.25, "boton": "¿Vos qué decías?", "legal": "Asesor en MG Pilar. Imágenes ilustrativas.", "guion": "Mandáselo al que siempre discute de autos.", "boton_y": 1230, "boton_entra": 2}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "estilo": "dinamico", "caida": 12, "portada": 1.1,
+ "copy": "Un MG cada 75 segundos. En Europa.\n\nEn 2026 la marca superó por primera vez las 400.000 ventas en un año en Europa: 29% más que en 2025, en 34 países. ¿El más vendido? El ZS.\n\nMandáselo al que dice \"¿quién compra eso?\".\nSi querés conocer el ZS Hybrid+ en Pilar, escribime por privado.\n\nVentas en Europa, incluido Reino Unido, según cifras anunciadas por MG el 17/12/2026. ZS: toda la gama. Imágenes ilustrativas.\n\n#MG #MGZS #AutosHibridos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "segundos", "pulsos": 3, "corte": "zoom", "cae": 0.6, "sacude": 1.3, "texto": "CADA_75_SEGUNDOS|*SE_VENDE_UN_MG*", "tam": [172, 196], "y": 1375, "paso": 1.3, "guion": "Cada setenta y cinco segundos se vende un MG."},
+  {"fondo": "rojo", "pulsos": 2, "corte": "golpe", "texto": "EN|*EUROPA*", "tam": [260, 360], "paso": 0.5, "guion": "En Europa."},
+  {"fondo": "ruta", "pulsos": 2, "corte": "latigo", "vel": 1.4, "texto": "¿CUÁNTOS|*EN_UN_AÑO?*", "tam": [230, 240], "y": 600, "paso": 0.5, "guion": "¿Cuántos son en un año?", "contador": {"a": 400000, "unidad": "MG"}},
+  {"clip": "2-banco/pexels/autopista-atardecer.mp4", "vel": 5, "luz": 0.08, "desde": 0.5, "pulsos": 1, "corte": "latigo", "oscurecer": 0.2, "contador": {"a": 400000, "unidad": "MG"}},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 1, "vel": 5, "pulsos": 1, "corte": "latigo_v", "giro": 26, "oscurecer": 0.2, "contador": {"a": 400000, "unidad": "MG"}},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 4, "vel": 9, "luz": 0.08, "pulsos": 1, "corte": "latigo", "giro": -30, "oscurecer": 0.2, "contador": {"a": 400000, "unidad": "MG"}},
+  {"fondo": "ruta", "pulsos": 1, "corte": "zoom", "vel": 2.4, "acelera": true, "contador": {"a": 400000, "unidad": "MG"}},
+  {"fondo": "oscuro", "pulsos": 1, "corte": "zoom", "texto": "¿LISTO?", "tam": 300, "y": 880},
+  {"fondo": "rojo", "pulsos": 3, "corte": "golpe", "texto": "400.000|*EN 2026*", "tam": [330, 260], "y": 800, "paso": 0.5, "legal": "Ventas en Europa, incluido Reino Unido.\nCifra anunciada por MG el 17/12/2026.", "guion": "Más de cuatrocientos mil."},
+  {"fondo": "barras", "pulsos": 4, "corte": "latigo", "barras": [["2025", 310000], ["2026", 400000]], "texto": "*+29%*|EN UN AÑO", "tam": [270, 150], "y": 400, "entra": 1, "paso": 0.25, "guion": "Un veintinueve por ciento más que el año pasado."},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 16, "vel": 4, "luz": 0.08, "pulsos": 3, "corte": "latigo_v", "giro": 14, "texto": "EN *34*|PAÍSES", "tam": [380, 280], "paso": 0.5},
+  {"fondo": "rojo", "pulsos": 3, "corte": "golpe", "logo": true, "logo_y": 590, "logo_tam": 500, "texto": "EL MÁS VENDIDO:|*EL ZS*", "tam": [190, 280], "y": 1110, "entra": 0.5, "paso": 0.25, "legal": "Modelo de MG más vendido en Europa en 2026.\nToda la gama ZS.", "guion": "¿El más vendido? El ZS."},
+  {"fondo": "oscuro", "pulsos": 5, "corte": "latigo", "texto": "MANDÁSELO AL|QUE DICE|*¿QUIÉN COMPRA ESO?*", "tam": [190, 190, 190], "y": 760, "paso": 0.25, "boton": "Escribime y te cuento", "legal": "Asesor en MG Pilar. Imágenes ilustrativas.", "guion": "Mandáselo al que dice: ¿quién compra eso?", "boton_y": 1230, "boton_entra": 2}
+ ]
+}

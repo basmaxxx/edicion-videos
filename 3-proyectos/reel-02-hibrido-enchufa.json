@@ -1,0 +1,17 @@
+{
+ "estilo": "dinamico", "caida": 8, "portada": 1.8,
+ "copy": "¿Un híbrido se enchufa? Este no.\n\nEl MG ZS Hybrid+ se recarga andando: con el motor a nafta y cada vez que frenás. Vos cargás nafta y listo. (Los híbridos enchufables sí llevan cable: son otro tipo.)\n\nMandáselo a quien todavía cree que hay que enchufarlo.\nPara conocerlo en Pilar, escribime por privado.\n\nDatos de la ficha técnica del importador. Imágenes ilustrativas.\n\n#MGZS #AutosHibridos #Pilar #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "enchufe", "pulsos": 3, "corte": "zoom", "cae": 99, "texto": "¿UN_HÍBRIDO|*SE_ENCHUFA?*", "tam": [230, 250], "y": 1270, "paso": 0.5, "guion": "¿Un híbrido se enchufa?"},
+  {"fondo": "enchufe", "pulsos": 2, "corte": "golpe", "cae": 0, "texto": "*ESTE_NO*", "tam": 350, "y": 1260, "guion": "Este no."},
+  {"fondo": "ruta", "pulsos": 2, "corte": "latigo", "vel": 1.8, "texto": "ENTONCES,|*¿CÓMO CARGA?*", "tam": [220, 240], "y": 640, "paso": 0.5, "guion": "Entonces, ¿cómo carga?"},
+  {"fondo": "oscuro", "pulsos": 1, "corte": "zoom", "texto": "MIRÁ", "tam": 360, "y": 880},
+  {"animacion": "electrico", "pulsos": 3, "corte": "golpe", "oscurecer": 0, "texto": "ARRANCÁS EN|*ELÉCTRICO*", "tam": [210, 280], "y": 620, "paso": 0.25, "legal": "A baja velocidad puede moverse solo con el motor eléctrico.", "guion": "Arrancás en eléctrico."},
+  {"animacion": "ambos", "pulsos": 3, "corte": "latigo", "oscurecer": 0, "texto": "ACELERÁS Y|*SE SUMAN*", "tam": [210, 280], "y": 620, "paso": 0.25, "guion": "Acelerás y se suman los dos motores."},
+  {"fondo": "rojo", "pulsos": 2, "corte": "golpe", "texto": "*191_HP*|COMBINADOS", "tam": [420, 200], "y": 840, "paso": 0.5},
+  {"animacion": "freno", "pulsos": 3, "corte": "latigo", "oscurecer": 0, "texto": "FRENÁS Y|*SE CARGA*", "tam": [230, 290], "y": 620, "paso": 0.25, "guion": "Y cuando frenás, se carga."},
+  {"fondo": "ruta", "pulsos": 3, "corte": "latigo_v", "vel": 1.4, "texto": "BATERÍA CON|*7 AÑOS*|DE GARANTÍA", "tam": [190, 340, 190], "y": 640, "paso": 0.25, "legal": "7 años o 150.000 km, según ficha técnica del importador.", "guion": "Batería con siete años de garantía."},
+  {"fondo": "rojo", "pulsos": 3, "corte": "golpe", "logo": true, "logo_y": 680, "logo_tam": 560, "texto": "ZS HYBRID+", "tam": 230, "y": 1130, "entra": 0.5, "paso": 0.5, "guion": "MG ZS híbrido."},
+  {"fondo": "oscuro", "pulsos": 5, "corte": "latigo", "texto": "MANDÁSELO A|QUIEN TODAVÍA|*CREE QUE SÍ*", "tam": [190, 190, 230], "y": 760, "paso": 0.25, "boton": "Escribime y te cuento", "legal": "Asesor en MG Pilar. Imágenes ilustrativas.", "guion": "Mandáselo a quien todavía cree que sí.", "boton_y": 1230, "boton_entra": 2}
+ ]
+}

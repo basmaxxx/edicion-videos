@@ -1,0 +1,18 @@
+{
+ "estilo": "dinamico", "caida": 11, "portada": 0.5,
+ "copy": "¿Cuál fue el auto más vendido de España en noviembre? No era alemán, ni francés, ni japonés.\n\nFue el MG ZS: 3.450 en un solo mes, según datos de ANFAC. Y ya está en Argentina, en versión Hybrid+ con 191 HP combinados.\n\nMandáselo a tu amigo que sabe de autos: ¿la sacaba?\nPara conocerlo en Pilar, escribime por privado.\n\nMatriculaciones de noviembre de 2026 en España, toda la gama ZS. Potencia según ficha técnica del importador. Imágenes ilustrativas.\n\n#MGZS #AutosHibridos #Nordelta #Pilar #ZonaNorte",
+ "escenas": [
+  {"fondo": "espana", "pulsos": 2, "corte": "zoom", "texto": "*¿EL_AUTO*|*MÁS_VENDIDO*|*DE_ESPAÑA?*", "tam": [230, 230, 230], "y": 900, "paso": 0, "guion": "¿Cuál es el auto más vendido de España?"},
+  {"fondo": "podio", "pulsos": 3, "corte": "golpe", "podio_y": 645, "texto": "¿QUIÉN FUE|*PRIMERO?*", "tam": [200, 260], "y": 390, "paso": 0.25, "legal": "Noviembre de 2026."},
+  {"fondo": "ruta", "pulsos": 1, "corte": "latigo", "vel": 1.6, "texto": "¿UN|*ALEMÁN?*", "tam": [230, 320], "y": 700, "paso": 0, "guion": "¿Alemán? ¿Francés? ¿Japonés?"},
+  {"clip": "2-banco/pexels/autopista-atardecer.mp4", "vel": 5, "luz": 0.08, "desde": 4, "pulsos": 1, "corte": "latigo_v", "oscurecer": 0.35, "texto": "¿UN|*FRANCÉS?*", "tam": [230, 320], "y": 700, "paso": 0},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 1, "vel": 5, "pulsos": 1, "corte": "latigo", "giro": 26, "oscurecer": 0.35, "texto": "¿UN|*JAPONÉS?*", "tam": [230, 320], "y": 700, "paso": 0},
+  {"fondo": "ruta", "pulsos": 2, "corte": "zoom", "vel": 2.4, "acelera": true, "texto": "¿TE|*RENDÍS?*", "tam": [230, 340], "y": 700, "paso": 0.5},
+  {"fondo": "oscuro", "pulsos": 1, "corte": "zoom", "texto": "FUE EL…", "tam": 300, "y": 880, "paso": 0.5},
+  {"fondo": "rojo", "pulsos": 4, "corte": "golpe", "logo": true, "logo_y": 600, "logo_tam": 520, "texto": "*MG_ZS*", "tam": 400, "y": 1100, "entra": 0.5, "legal": "Auto más vendido de España en noviembre de 2026.\nToda la gama ZS. Datos de ANFAC.", "guion": "El MG ZS. Primero en noviembre."},
+  {"fondo": "espana", "pulsos": 3, "corte": "latigo", "texto": "*3.450*|*EN_UN_MES*", "tam": [420, 240], "y": 900, "paso": 0.5, "guion": "Tres mil cuatrocientos cincuenta en un mes."},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 16, "vel": 4, "luz": 0.08, "pulsos": 3, "corte": "latigo_v", "giro": 14, "texto": "Y YA ESTÁ EN|*ARGENTINA*", "tam": [210, 280], "paso": 0.25, "guion": "Y ya está en Argentina."},
+  {"animacion": "ambos", "pulsos": 3, "corte": "latigo", "oscurecer": 0, "texto": "HÍBRIDO, CON|*191 HP*", "tam": [190, 320], "y": 600, "paso": 0.25, "chico": "MG ZS Hybrid+, potencia combinada", "chico_y": 905, "chico_tam": 60},
+  {"fondo": "oscuro", "pulsos": 5, "corte": "latigo", "texto": "MANDÁSELO A TU|AMIGO QUE|*SABE DE AUTOS*", "tam": [190, 190, 210], "y": 760, "paso": 0.25, "boton": "Escribime y te lo muestro", "legal": "Asesor en MG Pilar. Imágenes ilustrativas.", "guion": "Mandáselo a tu amigo que sabe de autos.", "boton_y": 1230, "boton_entra": 2}
+ ]
+}

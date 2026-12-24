@@ -1,9 +1,11 @@
 """Uso: python herramientas/editar.py 3-proyectos/NOMBRE.json
-Arma un Reel 1080x1920 a partir de una lista de escenas y lo deja en 4-para-aprobar."""
+Arma un Reel 1080x1920 a partir de una lista de escenas y lo deja en 4-para-aprobar.
+Si la receta trae "versiones", genera un video por cada una."""
 import json, shutil, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
+import animacion, dinamico
 R = Path(__file__).resolve().parent.parent
 FF = R/'herramientas/ffmpeg.exe'; FF = str(FF) if FF.exists() else shutil.which('ffmpeg') or sys.exit('Falta FFmpeg: corré python herramientas/preparar.py')
 W, H, FPS, X = 1080, 1920, 30, 90      # X = margen izquierdo
@@ -50,7 +52,21 @@ def cuadro(e, t):
     if e.get('legal'): d.text((X, 1520), e['legal'], font=fuente(32, 'segoeui'), fill=(40, 36, 32, 255) if e.get('legal_oscuro') else (255, 255, 255, 230))
     return im
 
+def escena_animada(i, e, tmp):
+    """Dibuja la escena cuadro por cuadro y se la pasa directo a FFmpeg."""
+    out = Path(tmp)/f'{i}.mp4'; dur = e['dur']; fijo = None
+    p = subprocess.Popen([FF, '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264',
+                          '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', str(out)], stdin=subprocess.PIPE)
+    for n in range(round(dur*FPS)):
+        t = n/FPS; txt = fijo or cuadro(e, 9 if i == 0 else t)
+        if t > 1.8 or i == 0: fijo = txt      # el texto ya terminó de entrar
+        im = animacion.dibujar(e['animacion'], t, dur); im.alpha_composite(txt); p.stdin.write(im.convert('RGB').tobytes())
+    p.stdin.close()
+    if p.wait(): raise RuntimeError(f'FFmpeg falló en la escena {i}')
+    return out
+
 def escena(a):
+    if 'animacion' in a[1]: return escena_animada(*a)
     i, e, tmp = a; fondo = sombra(e); t0 = 9 if i == 0 else 0   # el gancho se lee desde el primer cuadro
     tmp = Path(tmp); dur = e['dur']; carp = tmp/f's{i}'; carp.mkdir()
     for n in range(min(50, round(dur*FPS))): Image.alpha_composite(fondo, cuadro(e, t0+n/FPS)).save(carp/f'{n:04d}.png', compress_level=1)
@@ -68,10 +84,20 @@ def escena(a):
         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', 16, out)
     return out
 
+def version(c, v):
+    """Escenas de una versión: cada escena trae sus cambios bajo el nombre de la versión; false la saca."""
+    es = [{**e, **(e.get(v) or {})} for e in c['escenas'] if e.get(v) is not False]
+    return {**c, **c['versiones'][v], 'escenas': es}
+
 def main(p):
-    p = Path(p); c = json.loads(p.read_text(encoding='utf-8')); es = c['escenas']
-    faltan = [f for f in [c['musica'], c.get('voz'), *(e['clip'] for e in es)] if f and not (R/f).exists()]
+    p = Path(p); c = json.loads(p.read_text(encoding='utf-8'))
+    for v in c.get('versiones') or [None]: producir(version(c, v) if v else c, p.stem+(f'-{v}' if v else ''))
+
+def producir(c, nombre):
+    es = c['escenas']; din = c.get('estilo') == 'dinamico'
+    faltan = [f for f in [c.get('musica'), c.get('voz'), *(e.get('clip') for e in es), *('1-entrada/marca/logo-mg.png' for e in es if e.get('logo'))] if f and not (R/f).exists()]
     if faltan: sys.exit('Faltan archivos: '+', '.join(faltan))
+    if din: return dinamico.producir(c, nombre, R, FF)
     (R/'4-para-aprobar').mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         with ProcessPoolExecutor(6) as ex: vs = list(ex.map(escena, [(i, e, tmp) for i, e in enumerate(es)]))
@@ -88,10 +114,13 @@ def main(p):
             fc += [mus+'[m]', f'[{n+1}:a]highpass=f=80,acompressor,apad,atrim=0:{total},asplit[v1][v2]',
                    '[m][v1]sidechaincompress=threshold=0.03:ratio=8:release=400[m2]', '[m2][v2]amix=normalize=0,loudnorm=I=-14:TP=-1.5[a]']
         else: fc.append(mus+',loudnorm=I=-16:TP=-1.5[a]')
-        out = R/'4-para-aprobar'/f'{p.stem}.mp4'
+        out = R/'4-para-aprobar'/f'{nombre}.mp4'
         run(FF, '-v', 'error', '-y', *ent, '-filter_complex', ';'.join(fc), '-map', ult, '-map', '[a]', '-t', total, '-c:v', 'libx264',
-            '-preset', 'medium', '-crf', 19, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', 48000, '-b:a', '192k', '-movflags', '+faststart', out)
+            '-preset', 'fast', '-crf', 18, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', 48000, '-b:a', '192k', '-movflags', '+faststart', out)
         run(FF, '-v', 'error', '-y', '-ss', c.get('portada', 1.5), '-i', out, '-frames:v', 1, '-q:v', 2, out.with_suffix('.jpg'))
         if c.get('copy'): out.with_suffix('.txt').write_text(c['copy'], encoding='utf-8')
+        if any('guion' in e for e in es):      # texto para grabar la voz, con el segundo en que entra cada frase
+            ini = [sum(x['dur']-CRUCE for x in es[:i]) for i in range(n)]
+            out.with_name(nombre+'-guion.txt').write_text('\n'.join(f"{a:4.1f}s  {e['guion']}" for a, e in zip(ini, es) if 'guion' in e), encoding='utf-8')
         print(out, f'{total:.1f}s')
 if __name__ == '__main__': main(sys.argv[1])

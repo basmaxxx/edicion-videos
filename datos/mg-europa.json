@@ -1,0 +1,35 @@
+{
+ "tema": "MG en Europa: ventas, origen y diseño (consultado el 24/12/2026)",
+ "ventas": {
+  "europa_2026": "MG anunció el 17/12/2026 que superó las 400.000 unidades en el año (incluye Reino Unido), +29% frente a 310.000 en 2025. Fuentes: autoevolution, CarSauce, Híbridos y Eléctricos.",
+  "cada_75_segundos": "Un MG vendido cada 75 segundos en Europa. Fuente: Motor16, https://www.motor16.com/las-ultimas-noticias/mg-vende-un-coche-75-segundos/ (coincide con 400.000 en 350 días)",
+  "millon": "Un millón de autos acumulados en Europa desde 2011, anunciado en febrero de 2026. Fuentes: Just Auto, CompleteCar",
+  "red": "34 países. Fuentes: Just Auto, CarSauce",
+  "zs_europa_2026": "ZS: el MG más vendido en Europa, unas 130.000 unidades, toda la gama (no solo Hybrid+). Fuente: CarSauce, MotorBox",
+  "zs_espana_noviembre_2026": "ZS: auto más vendido de España en noviembre de 2026, 3.450 matriculaciones (toda la gama), datos ANFAC. Fuentes: Carnovo, km77. En el acumulado del año NO es primero: decir siempre 'en noviembre'."
+ },
+ "origen_y_diseno": {
+  "origen": "Marca nacida en Oxford, Inglaterra; el nombre viene de Morris Garages; la propia marca toma 1924 como año de origen. Fuentes: MG Motor UK (centenario), Hagerty, Zawya",
+  "hoy": "Pertenece a SAIC, grupo chino, y se fabrica principalmente en China. Fuente: Auto Express 2023",
+  "estudio": "SAIC Design tiene un estudio avanzado en Marylebone, Londres, desde 2018, que trabaja para MG. Fuentes: MG Car Club, Car Design News 2026",
+  "cyberster": "La idea del Cyberster nació en el Reino Unido, según su jefe de diseño. Fuente: Auto Express 2023"
+ },
+ "no_decir": "Que el ZS se diseñó o se fabrica en Europa; que MG es una marca europea sin aclarar que hoy es de SAIC; que el ZS Hybrid+ solo sumó esas cifras; que es el más vendido del año en España.",
+ "numeros_permitidos": [
+  "400.000",
+  "310.000",
+  "29",
+  "75",
+  "34",
+  "130.000",
+  "3.450",
+  "1924",
+  "2018",
+  "2011",
+  "2025",
+  "2026",
+  "1",
+  "17",
+  "12"
+ ]
+}

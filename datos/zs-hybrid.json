@@ -1,0 +1,20 @@
+{
+ "modelo": "MG ZS Hybrid+",
+ "fuente": "Ficha técnica de EXIMAR INTL S.A., https://d32t3vbefah0xk.cloudfront.net/AR/brochure/mg-zs-hev.pdf (leída el 24/12/2026)",
+ "ambas_versiones": {
+  "motor_naftero": "1.5 (1498 cm3), 4 cilindros, 100 HP, 128 Nm", "motor_electrico": "134 HP (100 kW), 250 Nm", "bateria": "1,83 kWh",
+  "potencia_combinada": "191 HP", "velocidad_maxima": "170 km/h", "0_a_100": "8,7 s", "consumo_combinado": "4,9 L cada 100 km", "tanque": "41 L",
+  "traccion": "delantera", "caja": "automática de 3 velocidades", "medidas_mm": "4.430 largo, 1.818 ancho, 1.635 alto, 2.610 entre ejes", "baul": "443 L", "peso": "1.420 kg",
+  "garantia": "6 años o 120.000 km", "garantia_bateria": "7 años o 150.000 km", "airbags": 6, "tablero": "digital de 7 pulgadas", "sonido": "6 altavoces", "usb": 3,
+  "equipamiento": "climatizador, encendido por botón, entrada sin llave, sensor de lluvia, salidas de aire traseras, faros LED, tapizado de cuero ecológico, Android Auto y Apple CarPlay, sensores traseros, ISOFIX",
+  "asistencias": "crucero adaptativo, frenado autónomo de emergencia, mantenimiento de carril, punto ciego, tráfico cruzado trasero, colisión frontal, asistencia en atascos"
+ },
+ "diferencias": {
+  "comfort": "pantalla 10,25 pulgadas, cámara trasera, llantas 17, asiento del conductor manual, espejos con plegado manual, sin techo panorámico ni asientos calefaccionados",
+  "luxury": "pantalla 12,3 pulgadas, cámara 360, llantas 18, asiento del conductor eléctrico con ajuste lumbar, espejos con plegado eléctrico, techo panorámico eléctrico, asientos delanteros calefaccionados"
+ },
+ "funcionamiento": "No se enchufa. A baja velocidad puede moverse en eléctrico; al acelerar se suman los dos motores; el naftero mueve un generador que recarga la batería; recupera energía al frenar. Fuentes: prensa de MG UK y reseñas de CarExpert y Autotrader NZ. No dar kilómetros ni velocidad en eléctrico: las fuentes no coinciden.",
+ "derivados": {"49": "litros en 1.000 km (4,9 x 10)", "1.000": "km del ejemplo", "100": "km de referencia del consumo"},
+ "numeros_permitidos": ["1.5","1498","4","128","134","250","1,83","191","170","8,7","4,9","100","41","3","4.430","1.818","1.635","2.610","443","1.420","6","120.000","7","150.000","10,25","12,3","17","18","360","0","49","1.000","1","2"],
+ "sin_verificar": "ZS naftero, MG3, HS, MG4 y Cyberster: no publicar datos técnicos hasta tener su ficha argentina."
+}
