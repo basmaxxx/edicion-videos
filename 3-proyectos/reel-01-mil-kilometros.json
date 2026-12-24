@@ -1,0 +1,57 @@
+{
+ "musica": "2-banco/musica/base-propia.wav",
+ "voz": null,
+ "portada": 1,
+ "copy": "1.000 km con 49 litros. Ese es el cálculo con el consumo combinado de ficha del MG ZS Hybrid+: 4,9 L cada 100 km.\n\nY son 191 HP combinados, sin enchufarlo.\n\n¿Cuánto gasta tu auto hoy? Te leo en comentarios.\nPara conocer el ZS en Pilar, escribime por WhatsApp: link en la bio.\n\nConsumo según ficha técnica del importador; el consumo real varía según el uso. Imágenes ilustrativas.\n\n#MGZS #AutosHibridos #Nordelta #Pilar #ZonaNorte",
+ "escenas": [
+  {
+   "clip": "2-banco/pexels/transito-lluvia.mp4",
+   "desde": 3,
+   "dur": 3.0,
+   "texto": "¿Cuánta nafta necesitás para hacer 1.000 km?",
+   "tam": 104
+  },
+  {
+   "clip": "2-banco/pexels/autopista-atardecer.mp4",
+   "desde": 1,
+   "dur": 3.4,
+   "vel": 1.5,
+   "texto": "Con un MG ZS Hybrid+:",
+   "numero": "# L",
+   "hasta": 49,
+   "cruce": "smoothup"
+  },
+  {
+   "clip": "2-banco/pexels/ruta-aerea.mp4",
+   "desde": 4,
+   "dur": 3.2,
+   "vel": 1.6,
+   "numero": "#",
+   "hasta": 4.9,
+   "dec": 1,
+   "chico": "litros cada 100 km\nCombinado, según ficha técnica",
+   "cruce": "smoothup"
+  },
+  {
+   "clip": "2-banco/pexels/ruta-arboles.mp4",
+   "desde": 1,
+   "dur": 3.2,
+   "numero": "# HP",
+   "hasta": 191,
+   "chico": "de potencia combinada.\nY no se enchufa.",
+   "cruce": "smoothup"
+  },
+  {
+   "clip": "1-entrada/marca/zs-ficha.jpg",
+   "dur": 4.0,
+   "foco": 0.5,
+   "y": 300,
+   "texto": "MG ZS Hybrid+",
+   "chico": "Conocelo en Pilar",
+   "boton": "Escribime por WhatsApp",
+   "legal": "Imágenes ilustrativas. El consumo real varía según el uso.",
+   "oscurecer": 0.4,
+   "legal_oscuro": true
+  }
+ ]
+}

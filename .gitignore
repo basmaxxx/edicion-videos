@@ -1,0 +1,14 @@
+# Material y resultados: no se suben (derechos de terceros y peso)
+1-entrada/**
+2-banco/pexels/**
+2-banco/musica/**
+2-banco/descartados/**
+4-para-aprobar/**
+5-publicado/**
+!**/
+!**/.gitkeep
+# Programas y archivos locales
+*.exe
+__pycache__/
+.env
+.claude/
