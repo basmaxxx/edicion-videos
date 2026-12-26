@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "deep",
+ "variante": 1,
+ "caida": 19,
+ "portada": 1.8,
+ "copy": "Suena raro, pero un híbrido saca más ventaja en el tránsito que en la ruta.\n\nEn un auto naftero, cada frenada es energía que se pierde en calor. En un híbrido, el motor eléctrico trabaja como generador y guarda una parte en la batería. Y cuando el auto está detenido, el motor naftero puede apagarse.\n\nEn ruta casi no se frena, así que esa ventaja es más chica.\n\n¿Hacés Panamericana todos los días? Escribime y vemos si te conviene.\n\nFuente: Departamento de Energía de Estados Unidos (fueleconomy.gov y AFDC). Consumo del ZS Hybrid+ según la ficha técnica argentina; el real varía según el uso. Cuenta de un asesor de MG Pilar, no oficial.\n\n#AutosHibridos #MGZS #Panamericana #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "noche", "dibujo": "curva", "dibujo_y": 330, "adelanto": 1.1, "titulo": "¿Un auto que gasta|menos *en el tránsito?*", "tam": 112, "pulsos": 6, "guion": "¿Un auto que gasta menos en el tránsito?"},
+  {"fondo": "noche", "dibujo": "curva", "dibujo_y": 330, "adelanto": 9, "recarga": true, "corte": "seguido", "etiqueta": "Auto naftero", "titulo": "Cada frenada|*pierde energía.*", "tam": 128, "bajada": "Se va en calor.", "pulsos": 7, "guion": "Cada frenada pierde energía."},
+  {"fondo": "noche", "dibujo": "suv", "dibujo_y": 400, "adelanto": 0.5, "adelanto2": 0.1, "energia": "hev", "etiqueta": "Auto híbrido", "titulo": "La frenada|*recarga la batería.*", "tam": 118, "bajada": "El motor eléctrico hace de generador.", "pulsos": 6, "guion": "La frenada recarga la batería."},
+  {"clip": "2-banco/pexels/transito-lluvia.mp4", "desde": 1, "corte": "golpe", "tono": "frio", "etiqueta": "Detenido", "titulo": "El motor naftero|*puede apagarse.*", "tam": 120, "bajada": "Y no gasta mientras esperás.", "pulsos": 6, "guion": "El motor naftero puede apagarse."},
+  {"fondo": "noche", "dibujo": "curva", "dibujo_y": 330, "adelanto": 0.8, "modo": "ruta", "etiqueta": "En ruta", "titulo": "Casi *no se frena.*", "tam": 126, "bajada": "Por eso la ventaja es más chica.", "pulsos": 6, "guion": "Casi no se frena."},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 8, "dy": -45, "etiqueta": "Litros cada 100 km", "dato": "4,9", "dato_tam": 400, "legal": "MG ZS Hybrid+: consumo combinado según ficha técnica\nargentina. El real varía según el uso.", "guion": "Cuatro coma nueve litros cada cien.", "pulsos": 8},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "¿Panamericana|*todos los días?*", "tam": 128, "accion": "Escribime y lo vemos juntos", "legal": "Fuente: Departamento de Energía de Estados Unidos.\nAsesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 8, "guion": "¿Panamericana todos los días?"}
+ ]
+}

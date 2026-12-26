@@ -1,0 +1,93 @@
+{
+ "estilo": "editorial",
+ "genero": "jazz",
+ "variante": 1,
+ "caida": 14,
+ "portada": 1.6,
+ "copy": "Hay un auto al lado tuyo y no lo ves.\n\nSe llama punto ciego: es la zona que los espejos no llegan a mostrar. Para eso existe un sensor que mira los costados y enciende un aviso cerca del espejo.\n\nEn un estudio del IIHS, de Estados Unidos, los autos con ese sistema tuvieron un 14% menos de choques al cambiar de carril.\n\nIgual, antes de cambiar, girá la cabeza. La ayuda no reemplaza tu mirada.\n\nEl MG ZS Hybrid+ lo trae en sus dos versiones. Preguntame y te lo muestro.\n\nFuentes: IIHS y ficha técnica argentina. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#SeguridadVial #MGZS #Panamericana #Nordelta #ZonaNorte",
+ "escenas": [
+  {
+   "fondo": "noche",
+   "dibujo": "cenital",
+   "dibujo_y": 230,
+   "adelanto": 1.0,
+   "llega": 2.6,
+   "titulo": "Hay un auto|que *no ves.*",
+   "tam": 146,
+   "pulsos": 5,
+   "guion": "Hay un auto que no ves."
+  },
+  {
+   "fondo": "noche",
+   "dibujo": "cenital",
+   "dibujo_y": 230,
+   "adelanto": 9,
+   "desde": 9,
+   "corte": "seguido",
+   "titulo": "Se llama|*punto ciego.*",
+   "tam": 146,
+   "bajada": "El espejo no llega a mostrarlo.",
+   "pulsos": 5,
+   "guion": "Se llama punto ciego."
+  },
+  {
+   "clip": "2-banco/pexels/transito-lluvia.mp4",
+   "desde": 5,
+   "tono": "frio",
+   "titulo": "Y con lluvia,|*peor.*",
+   "tam": 140,
+   "bajada": "Se ve menos y se decide rápido.",
+   "pulsos": 4,
+   "guion": "Y con lluvia, peor."
+  },
+  {
+   "fondo": "noche",
+   "dibujo": "cenital",
+   "dibujo_y": 230,
+   "adelanto": 9,
+   "desde": 0.6,
+   "llega": 2.0,
+   "aviso": true,
+   "corte": "golpe",
+   "titulo": "Un sensor|*mira por vos.*",
+   "tam": 140,
+   "bajada": "Y te avisa cerca del espejo.",
+   "pulsos": 5,
+   "guion": "Un sensor mira por vos."
+  },
+  {
+   "clip": "2-banco/pexels/gotas-parabrisas.mp4",
+   "desde": 2,
+   "tono": "frio",
+   "dato": "14%",
+   "dato_tam": 400,
+   "bajada": "menos choques al cambiar de carril",
+   "legal": "IIHS (EE.UU.), 2018: autos con detección de punto ciego.",
+   "guion": "Catorce por ciento menos de choques.",
+   "pulsos": 5
+  },
+  {
+   "fondo": "noche",
+   "dibujo": "volante",
+   "dibujo_y": 290,
+   "adelanto": 0.6,
+   "titulo": "Igual,|*girá la cabeza.*",
+   "tam": 140,
+   "bajada": "La ayuda no reemplaza tu mirada.",
+   "pulsos": 4,
+   "guion": "Igual, girá la cabeza."
+  },
+  {
+   "firma": true,
+   "firma_y": 420,
+   "pos": "centro",
+   "dy": 100,
+   "titulo": "El ZS Hybrid+|*lo trae.*",
+   "tam": 128,
+   "accion": "Escribime y te lo muestro",
+   "legal": "Fuentes: IIHS y ficha técnica argentina, versiones\nComfort y Luxury. Asesor en MG Pilar. Dibujos ilustrativos.",
+   "pulsos": 6,
+   "guion": "El ZS Hybrid+ lo trae."
+  }
+ ]
+}

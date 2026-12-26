@@ -1,0 +1,22 @@
+{
+ "tema": "Manejo, seguridad y tipos de auto (consultado el 25/12/2026)",
+ "tipos": "HEV: motor a combustión y eléctrico, no se enchufa. PHEV: se enchufa y también carga nafta, batería más grande. EV: solo se enchufa. Fuente: https://afdc.energy.gov/vehicles/electric-basics-hev , -phev y -ev",
+ "transito": "Un híbrido aprovecha más el frenado regenerativo en ciudad que en ruta, y puede apagar el motor al detenerse. Fuente: https://fueleconomy.gov/feg/atv-hev.shtml (leído en el resultado de búsqueda; la página no abrió) y AFDC. No dar porcentajes para el ZS.",
+ "frenado_automatico": "Alerta de colisión más frenado automático: 50% menos choques por alcance (Cicchino, 2017). Fuente: https://www.iihs.org/research-areas/advanced-driver-assistance",
+ "punto_ciego": "Detección de punto ciego: 14% menos choques al cambiar de carril (Cicchino, 2018). Misma fuente.",
+ "ruta": "Matafuego y balizas: Ley 24.449, artículo 40 inciso f. Pausa cada dos horas o 200 km; licencia, seguro, cédula, VTV y DNI (La Capital, 08/12/2024). Aceite, neumáticos con el de auxilio, líquido de frenos, refrigerante, luces, limpiaparabrisas (La Gaceta, 23/12/2026).",
+ "no_decir": "Que estos sistemas evitan todos los choques o que el ZS tiene esos porcentajes: son estudios de otros autos, en EE.UU.",
+ "numeros_permitidos": [
+  "50",
+  "14",
+  "2017",
+  "2018",
+  "200",
+  "24.449",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "minimal",
+ "variante": 1,
+ "caida": 28,
+ "portada": 1.6,
+ "copy": "HEV, PHEV, EV. Tres siglas que se parecen y tres formas distintas de usar el auto.\n\nHEV, híbrido: no se enchufa. Carga nafta y la batería se recarga al andar.\nPHEV, híbrido enchufable: tiene una batería más grande. Se enchufa y también carga nafta.\nEV, eléctrico: solo se enchufa.\n\nEl MG ZS Hybrid+ es un HEV.\n\nMandáselo al que los confunde.\n\nFuente: Departamento de Energía de Estados Unidos (AFDC). Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#AutosHibridos #AutosElectricos #MG #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 400, "adelanto": 1.5, "energia": "phev", "adelanto2": 1.0, "titulo": "HEV, PHEV, EV.|*¿Cuál es cuál?*", "tam": 130, "guion": "Hache e ve, pe hache, e ve. ¿Cuál es cuál?", "pulsos": 5},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 400, "adelanto": 9, "energia": "hev", "corte": "seguido", "titulo": "Los tres tienen|*motor eléctrico.*", "tam": 122, "bajada": "Cambia de dónde sale la energía.", "pulsos": 5, "guion": "Los tres tienen motor eléctrico."},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 400, "adelanto": 9, "adelanto2": 9, "energia": "hev", "corte": "seguido", "etiqueta": "HEV: híbrido", "titulo": "No se enchufa.|*Carga nafta.*", "tam": 128, "bajada": "La batería se recarga al andar.", "pulsos": 6, "guion": "No se enchufa. Carga nafta."},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 400, "adelanto": 9, "adelanto2": 0.2, "energia": "phev", "corte": "seguido", "etiqueta": "PHEV: híbrido enchufable", "titulo": "Se enchufa|*y carga nafta.*", "tam": 128, "bajada": "Con una batería más grande.", "pulsos": 6, "guion": "Se enchufa y carga nafta."},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 400, "adelanto": 9, "adelanto2": 0.2, "energia": "ev", "corte": "seguido", "etiqueta": "EV: eléctrico", "titulo": "Solo|*se enchufa.*", "tam": 140, "bajada": "Sin tanque de nafta.", "pulsos": 6, "guion": "Solo se enchufa."},
+  {"fondo": "noche", "corte": "golpe", "dibujo": "lista", "dibujo_y": 480, "renglon": 170, "letra": 92, "items": [["HEV", "nafta"], ["PHEV", "nafta y enchufe"], ["EV", "enchufe"]], "pos": "abajo", "titulo": "En *una* pantalla.", "tam": 100, "guion": "Nafta. Nafta y enchufe. Solo enchufe.", "pulsos": 7},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 12, "titulo": "El MG ZS Hybrid+|*es un HEV.*", "tam": 120, "bajada": "No se enchufa.", "pulsos": 5, "guion": "El MG ZS Hybrid+ es un HEV."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que|*los confunde.*", "tam": 128, "accion": "Guardalo para cuando elijas", "legal": "Fuente: Departamento de Energía de Estados Unidos.\nAsesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 7, "guion": "Mandáselo al que los confunde."}
+ ]
+}

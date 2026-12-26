@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "jazz",
+ "caida": 13,
+ "portada": 1.2,
+ "copy": "Londres, 1969: mirás el espejo y te sigue un MG común y corriente. O eso parece.\n\nLa policía buscaba un auto potente y eligió el MGC, la versión de seis cilindros del MGB. Encargó 19 a lo largo de tres años para usarlos sin identificar. Por fuera, su única marca era una placa negra que decía Police, atrás. Adentro llevaban una radio en la guantera y una campana.\n\nLo mejor: después de cada turno controlaban el velocímetro. Si medía mal, anulaban las multas de ese día.\n\nMandáselo al que siempre va apurado.\n\nFuente: MG Car Club. Imágenes ilustrativas. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #Londres #Nordelta #ZonaNorte",
+ "escenas": [
+  {"pulsos": 4, "dibujo": "espejo", "desde": 0.6, "titulo": "¿Quién|*te sigue?*", "tam": 160, "guion": "¿Quién te sigue?"},
+  {"pulsos": 4, "clip": "2-banco/pexels/gotas-parabrisas.mp4", "desde": 6, "aumento": 1.42, "encuadre": 0.62, "altura": 0.45, "tono": "frio", "etiqueta": "Londres, 1969", "titulo": "La policía buscaba|*un auto potente.*", "tam": 124, "guion": "Londres, 1969. La policía buscaba un auto potente."},
+  {"pulsos": 5, "dibujo": "roadster", "dibujo_y": 520, "adelanto": 0.2, "etiqueta": "MGC", "titulo": "Y eligió|*un deportivo.*", "tam": 140, "bajada": "La versión de seis cilindros del MGB.", "guion": "Y eligió un deportivo: el MGC, de seis cilindros."},
+  {"pulsos": 5, "dibujo": "espejo", "desde": 3, "titulo": "Por fuera,|*uno más.*", "tam": 146, "bajada": "Atrás, una placa negra decía Police.", "guion": "Por fuera era uno más."},
+  {"pulsos": 5, "clip": "2-banco/pexels/gotas-parabrisas.mp4", "desde": 10.5, "aumento": 1.42, "encuadre": 0.62, "altura": 0.45, "tono": "frio", "titulo": "Adentro, una radio|y *una campana.*", "tam": 124, "bajada": "La radio iba en la guantera.", "guion": "Adentro llevaba una radio y una campana."},
+  {"pulsos": 5, "corte": "golpe", "clip": "2-banco/pexels/transito-lluvia.mp4", "desde": 8, "tono": "frio", "etiqueta": "Encargados en tres años", "dato": "19", "titulo": "MG sin *identificar.*", "tam": 108, "legal": "MGC, Policía Metropolitana de Londres, pedido de 1969.\nFuente: MG Car Club.", "guion": "Encargaron diecinueve, para sorprender infractores."},
+  {"pulsos": 6, "dibujo": "reloj", "dibujo_y": 280, "titulo": "Tras cada turno,|*medían el velocímetro.*", "tam": 110, "bajada": "Si fallaba, anulaban las multas del día.", "guion": "Tras cada turno medían el velocímetro. Si fallaba, anulaban las multas."},
+  {"pulsos": 4, "dibujo": "roadster", "dibujo_y": 520, "adelanto": 3, "fase": 0.1, "titulo": "Uno de ellos|*todavía existe.*", "tam": 134, "bajada": "Restaurado, como en aquellos años.", "guion": "Uno de ellos todavía existe."},
+  {"pulsos": 6, "corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que|siempre va *apurado.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuente: MG Car Club.\nAsesor en MG Pilar. Imágenes ilustrativas.", "guion": "Mandáselo al que siempre va apurado."}
+ ]
+}

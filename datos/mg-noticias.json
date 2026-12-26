@@ -1,0 +1,18 @@
+{
+ "tema": "Noticias de MG (consultado el 24/12/2026). Revisar antes de reutilizar: envejecen.",
+ "hs_argentina": "MG HS Hybrid+ en concesionarios argentinos desde fines de octubre de 2026, versión Luxury: 221 HP combinados, 5,5 L/100 km combinado WLTP, 4,67 m de largo, baúl de 441 litros, híbrido que no se enchufa. Fuentes: Parabrisas (26/10/2026), Motorweb Argentina (27/10/2026)",
+ "bateria_semisolida": "MG presentó en marzo de 2026 la batería semisólida SolidCore, anunciada para Europa hacia fines de 2026. El MG4 en China ya usa una batería semisólida desde diciembre de 2025. No confirmé que ya se venda en Europa. Fuentes: electrive (25/03/2026), Electrek (26/03/2026)",
+ "proximos_argentina": "Según Autoweb (02/10/2026), MG4 Urban y S5 EV se esperan para 2027, sin fecha. No usar como promesa.",
+ "no_decir": "Que la batería es de estado sólido; que ya se vende en Europa o llega a la Argentina; precios; fechas de modelos futuros como confirmadas.",
+ "numeros_permitidos": [
+  "221",
+  "5,5",
+  "100",
+  "4,67",
+  "441",
+  "3",
+  "15",
+  "4",
+  "2"
+ ]
+}

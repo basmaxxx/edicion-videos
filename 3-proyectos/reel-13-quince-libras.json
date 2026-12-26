@@ -1,0 +1,19 @@
+{
+ "estilo": "editorial",
+ "genero": "piano",
+ "variante": 1,
+ "caida": 21,
+ "portada": 2.2,
+ "copy": "Ganó una medalla de oro y terminó en un desarmadero.\n\nEn 1925, el gerente de Morris Garages, Cecil Kimber, se hizo armar un auto para competir. Con él ganó una medalla de oro en la prueba de Land's End, en Inglaterra. Poco después se lo vendió a un amigo por 300 libras.\n\nAños más tarde lo vieron tirando de un acoplado con comida para chanchos. En 1932, un empleado de MG lo encontró en un desarmadero de Manchester y lo compró por 15 libras.\n\nHoy se lo conoce como Old Number One y está en el British Motor Museum. No fue el primer MG de todos, pero sí el primero hecho especialmente para competir.\n\nMandáselo al que nunca tira nada.\n\nFuentes: MG Owners' Club, MG Car Club y British Motor Museum. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #AutosClasicos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "clasico", "dibujo_y": 380, "adelanto": 1.25, "titulo": "¿Cuánto pagarías|por *este auto?*", "tam": 126, "pulsos": 4, "guion": "¿Cuánto pagarías por este auto?"},
+  {"fondo": "papel", "dibujo": "fachada", "dibujo_y": 330, "adelanto": 0.3, "etiqueta": "Oxford, Inglaterra, 1925", "titulo": "MG se hizo un auto|*para competir.*", "tam": 116, "bajada": "El primero pensado solo para eso.", "pulsos": 4, "guion": "MG se hizo un auto para competir."},
+  {"fondo": "papel", "dibujo": "medalla", "dibujo_y": 250, "adelanto": 0.2, "etiqueta": "Prueba de Land's End", "titulo": "Y ganó|*medalla de oro.*", "tam": 132, "bajada": "Lo corrió su creador, Cecil Kimber.", "pulsos": 4, "guion": "Y ganó medalla de oro."},
+  {"fondo": "papel", "dibujo": "clasico", "dibujo_y": 380, "adelanto": 0.6, "etiqueta": "Poco después", "titulo": "Se vendió|*por 300 libras.*", "tam": 130, "bajada": "Lo compró un amigo de Kimber.", "pulsos": 4, "guion": "Se vendió por 300 libras."},
+  {"fondo": "papel", "dibujo": "remolque", "dibujo_y": 400, "adelanto": 0.3, "etiqueta": "Años más tarde", "titulo": "Lo usaban para llevar|*comida de chanchos.*", "tam": 108, "bajada": "Enganchado a un acoplado.", "pulsos": 5, "guion": "Lo usaban para llevar comida de chanchos."},
+  {"corte": "golpe", "fondo": "noche", "pos": "centro", "etiqueta": "Manchester, 1932", "titulo": "Apareció en|*un desarmadero.*", "tam": 132, "pulsos": 4, "guion": "Apareció en un desarmadero."},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 2, "tono": "mono", "etiqueta": "Libras: lo que pagaron", "dato": "15", "dato_tam": 430, "cuenta": 2, "bajada": "Lo compró un empleado de MG.", "guion": "Lo rescataron por quince libras.", "pulsos": 4},
+  {"fondo": "papel", "dibujo": "clasico", "dibujo_y": 380, "adelanto": 0.6, "etiqueta": "Hoy", "titulo": "Está en|*un museo inglés.*", "tam": 126, "bajada": "Lo llaman Old Number One.", "pulsos": 4, "guion": "Está en un museo inglés."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que|*nunca tira nada.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuentes: MG Owners' Club, MG Car Club\ny British Motor Museum. Asesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 5, "guion": "Mandáselo al que nunca tira nada."}
+ ]
+}

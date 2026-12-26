@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "cuerdas",
+ "variante": 2,
+ "caida": 24,
+ "portada": 1.6,
+ "copy": "Algunos soldados volvieron de la guerra con un recuerdo de cuatro ruedas.\n\nEn 1945, MG lanzó el TC, un biplaza descapotable. Los soldados estadounidenses habían conocido esos autos en Inglaterra, y algunos se los llevaron a casa. Todos tenían el volante a la derecha: nunca se hizo con el volante a la izquierda.\n\nSe fabricaron unos 10.000 hasta 1949, y unos 2.000 se vendieron oficialmente en Estados Unidos. Allá ayudaron a empezar la moda de los autos deportivos. Phil Hill, que después fue campeón de Fórmula 1, ganó carreras con uno.\n\nMandáselo al que vuelve de viaje con la valija llena.\n\nFuente principal: OldMotors. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #AutosClasicos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "barco", "dibujo_y": 300, "adelanto": 1.4, "titulo": "Un recuerdo de guerra|*con cuatro ruedas.*", "tam": 108, "pulsos": 6, "guion": "Un recuerdo de guerra con cuatro ruedas."},
+  {"fondo": "papel", "dibujo": "clasico", "dibujo_y": 380, "adelanto": 0.4, "etiqueta": "Inglaterra, 1945", "titulo": "MG lanzó|*el TC.*", "tam": 146, "bajada": "Un biplaza descapotable.", "pulsos": 6, "guion": "MG lanzó el TC."},
+  {"fondo": "papel", "dibujo": "barco", "dibujo_y": 300, "adelanto": 0.6, "etiqueta": "Al terminar la guerra", "titulo": "Los soldados|*se lo llevaron.*", "tam": 128, "bajada": "De Inglaterra a Estados Unidos.", "pulsos": 6, "guion": "Los soldados se lo llevaron."},
+  {"fondo": "papel", "dibujo": "volante", "dibujo_y": 290, "adelanto": 0.4, "simple": 1, "etiqueta": "Con un detalle", "titulo": "Volante|*a la derecha.*", "tam": 140, "bajada": "Allá, del lado contrario.", "pulsos": 6, "guion": "Volante a la derecha."},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 18, "corte": "golpe", "vel": 1.4, "etiqueta": "Autos fabricados hasta 1949", "dato": "10.000", "dato_tam": 300, "bajada": "Unos 2.000 se vendieron allá.", "guion": "Se fabricaron unos diez mil.", "pulsos": 7},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 2, "titulo": "Y ayudó a empezar|*una moda.*", "tam": 120, "bajada": "La de los deportivos, en Estados Unidos.", "pulsos": 6, "guion": "Y ayudó a empezar una moda."},
+  {"fondo": "papel", "dibujo": "medalla", "dibujo_y": 250, "adelanto": 0.3, "etiqueta": "Phil Hill", "titulo": "Ganó con un TC. Después,|*campeón de Fórmula 1.*", "tam": 104, "bajada": "Lo fue en 1961.", "pulsos": 6, "guion": "Ganó con un TC. Después, campeón de Fórmula 1."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que vuelve|*con la valija llena.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuente: OldMotors. Asesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 7, "guion": "Mandáselo al que vuelve con la valija llena."}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "estilo": "editorial", "genero": "minimal", "caida": 4, "portada": 1,
+ "copy": "Tres noticias de MG para cerrar el año:\n\n1. El HS Hybrid+ ya está en Argentina: 221 HP combinados y un baúl de 441 litros.\n2. MG superó por primera vez las 400.000 ventas en un año en Europa, 29% más que en 2025.\n3. La marca presentó su batería semisólida: en China ya se usa y Europa es el próximo paso.\n\n¿Cuál querés que te cuente mejor? Comentá 1, 2 o 3.\n\nHS: datos informados en su lanzamiento, octubre de 2026. Ventas: anuncio de MG del 17/12/2026, incluye Reino Unido. Cuenta de un asesor de MG Pilar, no oficial. Imágenes ilustrativas.\n\n#MG #MGHS #AutosHibridos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"pulsos": 4, "clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 2, "tono": "natural", "etiqueta": "Diciembre 2026", "titulo": "Tres noticias|*de MG.*", "tam": 156, "guion": "Tres noticias de MG."},
+  {"pulsos": 4, "marco": [96, 240, 888, 660], "clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 6.2, "tono": "calido", "etiqueta": "1   Argentina", "titulo": "Llegó el|*HS híbrido.*", "tam": 140, "guion": "Una: llegó el HS híbrido."},
+  {"pulsos": 4, "corte": "seguido", "marco": [96, 240, 888, 660], "clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 8.6, "tono": "calido", "etiqueta": "MG HS Hybrid+", "titulo": "221 HP combinados,|441 litros *de baúl.*", "tam": 104, "legal": "Datos informados en su lanzamiento, octubre de 2026.", "guion": "Con doscientos veintiún caballos."},
+  {"pulsos": 6, "fondo": "papel", "pos": "arriba", "dibujo": "barras", "dibujo_y": 1010, "barras": [["2025", 310000], ["2026", 400000]], "etiqueta": "2   Europa", "titulo": "Más de 400.000|MG *en un año.*", "tam": 132, "legal": "Primera vez, 29% más que en 2025.\nAnuncio de MG del 17/12/2026. Incluye Reino Unido.", "guion": "Dos: más de cuatrocientos mil MG en Europa, en un año."},
+  {"pulsos": 6, "dibujo": "capas", "dibujo_y": 250, "etiqueta": "3   Tecnología", "titulo": "Batería|*semisólida.*", "tam": 134, "bajada": "Ya se usa en China. Próximo paso: Europa.", "legal": "Presentada por MG en marzo de 2026. Dibujo ilustrativo.", "guion": "Tres: la batería semisólida, que ya se usa en China."},
+  {"pulsos": 6, "corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "¿Cuál querés que|te cuente *mejor?*", "accion": "Comentá 1, 2 o 3", "legal": "Asesor en MG Pilar. Imágenes ilustrativas.", "guion": "¿Cuál querés que te cuente mejor?"}
+ ]
+}

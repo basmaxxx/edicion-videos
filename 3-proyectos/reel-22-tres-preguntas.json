@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "jazz",
+ "variante": 2,
+ "caida": 20,
+ "portada": 2.0,
+ "copy": "Un test drive te dice mucho, si sabés qué mirar.\n\n1. ¿Veo bien para los cuatro lados? Ajustá la butaca y los espejos antes de salir.\n2. ¿Entra mi vida en el baúl? Llevá el cochecito, los palos o la valija y probá.\n3. ¿Cómo va en mi recorrido? Pedí tránsito y también algo de ruta.\n\nY una más: ¿me gusta? También cuenta.\n\nSi estás por Nordelta o zona norte, escribime y coordinamos una prueba en Pilar.\n\nDibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#TestDrive #MG #MGPilar #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "volante", "dibujo_y": 270, "adelanto": 1.3, "titulo": "Tres preguntas para|*un test drive.*", "tam": 116, "pulsos": 5, "guion": "Tres preguntas para un test drive."},
+  {"fondo": "noche", "dibujo": "cenital", "dibujo_y": 230, "modo": "camara", "adelanto": 0.6, "etiqueta": "Primera", "titulo": "¿Veo bien para|*los cuatro lados?*", "tam": 118, "bajada": "Ajustá butaca y espejos antes de salir.", "pulsos": 5, "guion": "¿Veo bien para los cuatro lados?"},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 420, "adelanto": 0.4, "etiqueta": "Segunda", "titulo": "¿Entra mi vida|*en el baúl?*", "tam": 128, "bajada": "Llevá el cochecito, los palos, la valija.", "pulsos": 5, "guion": "¿Entra mi vida en el baúl?"},
+  {"fondo": "noche", "dibujo": "curva", "dibujo_y": 330, "adelanto": 0.2, "etiqueta": "Tercera", "titulo": "¿Cómo va en|*mi recorrido?*", "tam": 130, "bajada": "Pedí tránsito y también algo de ruta.", "pulsos": 5, "guion": "¿Cómo va en mi recorrido?"},
+  {"corte": "golpe", "fondo": "noche", "pos": "centro", "etiqueta": "Y una más", "titulo": "¿Me *gusta?*", "tam": 170, "bajada": "También cuenta.", "pulsos": 4, "guion": "¿Me gusta?"},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 2, "titulo": "Diez minutos|*dicen mucho.*", "tam": 130, "pulsos": 4, "guion": "Diez minutos dicen mucho."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Probá un MG|*en Pilar.*", "tam": 128, "accion": "Escribime y coordinamos", "legal": "Asesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 6, "guion": "Probá un MG en Pilar."}
+ ]
+}

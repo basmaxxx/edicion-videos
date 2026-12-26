@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "minimal",
+ "variante": 2,
+ "caida": 23,
+ "portada": 2.0,
+ "copy": "Antes de elegir el auto, medí la cochera.\n\nEl MG ZS Hybrid+ mide 4,43 metros de largo, 1,82 de ancho y 1,64 de alto. Pero no alcanza con eso. Fijate también en:\n\n- El largo con el portón cerrado.\n- El ancho entre columnas, con los espejos abiertos.\n- El punto más bajo: portón, vigas y caños.\n- El lugar para abrir la puerta y el baúl.\n\nPasame tus medidas por mensaje y lo vemos juntos.\n\nMedidas según la ficha técnica argentina, redondeadas. Dibujos ilustrativos, no están a escala. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MGZS #Cochera #AutosHibridos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "frente", "dibujo_y": 290, "adelanto": 1.4, "dudas": true, "titulo": "¿Entra en|*tu cochera?*", "tam": 146, "pulsos": 5, "guion": "¿Entra en tu cochera?"},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 340, "adelanto": 0.7, "cotas": [["largo", "4,43 m"]], "etiqueta": "Largo", "titulo": "Sumale lugar|*para el baúl.*", "tam": 124, "bajada": "Y para pasar caminando.", "pulsos": 6, "guion": "Sumale lugar para el baúl."},
+  {"fondo": "papel", "dibujo": "frente", "dibujo_y": 210, "adelanto": 9, "cota": "1,82 m", "etiqueta": "Ancho", "titulo": "Medí también con|*los espejos abiertos.*", "tam": 104, "bajada": "Y con la puerta para bajar.", "pulsos": 6, "guion": "Medí también con los espejos abiertos."},
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 380, "adelanto": 9, "cotas": [["alto", "1,64 m"]], "etiqueta": "Alto", "titulo": "Buscá el punto|*más bajo.*", "tam": 124, "bajada": "Portón, vigas y caños.", "pulsos": 6, "guion": "Buscá el punto más bajo."},
+  {"fondo": "noche", "corte": "golpe", "dibujo": "lista", "dibujo_y": 420, "renglon": 150, "letra": 66, "items": ["Largo, con el portón cerrado", "Ancho, entre columnas", "Alto, en el punto más bajo", "Espacio para abrir la puerta"], "titulo": "Cuatro medidas,|*una cinta métrica.*", "tam": 104, "pulsos": 8, "guion": "Cuatro medidas, una cinta métrica."},
+  {"fondo": "papel", "dibujo": "frente", "dibujo_y": 290, "adelanto": 9, "dudas": true, "titulo": "El dato que falta|*es el tuyo.*", "tam": 124, "pulsos": 5, "guion": "El dato que falta es el tuyo."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Pasame tus medidas|*y lo vemos.*", "tam": 128, "accion": "Escribime por mensaje", "legal": "MG ZS Hybrid+: medidas de la ficha técnica argentina,\nredondeadas. Asesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 7, "guion": "Pasame tus medidas y lo vemos."}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "piano",
+ "variante": 2,
+ "caida": 16,
+ "portada": 2.2,
+ "copy": "Tenía 19 años, estudiaba en Cambridge y manejaba un MG azul.\n\nEra un MGC GT de 1968: seis cilindros y carrocería cupé. El MGC se fabricó por poco tiempo, entre 1967 y 1969, y fue también el modelo que eligió la policía de Londres.\n\nEl estudiante era Carlos, entonces príncipe de Gales. Lo conservó unos 30 años y después se lo pasó a su hijo William. En 2022, aquel estudiante llegó a rey.\n\nMandáselo a quien todavía se acuerda de su primer auto.\n\nFuentes: The Telegraph, Classic Car Weekly y National Motor Museum. Sin relación con la Casa Real. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #AutosClasicos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "coupe", "dibujo_y": 440, "adelanto": 1.4, "titulo": "19 años|y *un MG azul.*", "tam": 140, "pulsos": 4, "guion": "19 años y un MG azul."},
+  {"fondo": "papel", "dibujo": "colegio", "dibujo_y": 270, "adelanto": 0.4, "etiqueta": "Cambridge, 1968", "titulo": "El dueño era|*un estudiante.*", "tam": 126, "bajada": "Del Trinity College.", "pulsos": 4, "guion": "El dueño era un estudiante."},
+  {"fondo": "papel", "dibujo": "coupe", "dibujo_y": 440, "adelanto": 9, "etiqueta": "MGC GT", "titulo": "Seis cilindros,|*dos puertas.*", "tam": 128, "bajada": "Se fabricó solo entre 1967 y 1969.", "pulsos": 4, "guion": "Seis cilindros, dos puertas."},
+  {"fondo": "noche", "dibujo": "espejo", "dibujo_y": 560, "desde": 1.5, "titulo": "El mismo modelo|*que eligió la policía.*", "tam": 108, "bajada": "El MGC, en las calles de Londres.", "pulsos": 4, "guion": "El mismo modelo que eligió la policía."},
+  {"corte": "golpe", "fondo": "noche", "pos": "centro", "titulo": "El estudiante era|*el príncipe Carlos.*", "tam": 122, "pulsos": 4, "guion": "El estudiante era el príncipe Carlos."},
+  {"fondo": "papel", "dibujo": "coupe", "dibujo_y": 440, "adelanto": 0.5, "etiqueta": "Unos 30 años después", "titulo": "Se lo pasó|*a su hijo William.*", "tam": 126, "bajada": "El auto quedó en la familia.", "pulsos": 4, "guion": "Se lo pasó a su hijo William."},
+  {"fondo": "noche", "dibujo": "colegio", "dibujo_y": 270, "adelanto": 0.5, "etiqueta": "2022", "titulo": "Y el estudiante|*llegó a rey.*", "tam": 132, "pulsos": 4, "guion": "Y el estudiante llegó a rey."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo a quien|*extraña su primer auto.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuentes: The Telegraph, Classic Car Weekly y National\nMotor Museum. Dibujos ilustrativos. Asesor en MG Pilar.", "pulsos": 5, "guion": "Mandáselo a quien extraña su primer auto."}
+ ]
+}

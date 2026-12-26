@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "cuerdas",
+ "caida": 23,
+ "portada": 0.6,
+ "copy": "395 km/h. En 1957. Con un motor de 1,5 litros.\n\nEn esos años, MG se hacía conocer con récords. Para este creó el EX181, un auto con forma de gota: el piloto iba adelante y el motor, detrás. Ese motor derivaba del MGA de calle y llegaba a unos 290 HP.\n\nLo manejó Stirling Moss, subcampeón de Fórmula 1 en 1956 y 1957, en el salar de Bonneville. El récord anterior de la clase era de 327 km/h. Dos años después, el mismo auto llegó a 410 con Phil Hill.\n\nMandáselo al que ama los autos.\n\nFuentes: Motor Sport y Silodrome. Récord de su clase, en pista cerrada y con un prototipo. En la calle, siempre a la velocidad permitida. Imágenes ilustrativas. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #StirlingMoss #Nordelta #ZonaNorte",
+ "escenas": [
+  {"pulsos": 5, "clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 7, "titulo": "¿A cuánto llegó|un MG *en 1957?*", "tam": 134, "guion": "¿A cuánto llegó un MG en 1957?"},
+  {"pulsos": 6, "dibujo": "roadster", "dibujo_y": 520, "adelanto": 0.2, "etiqueta": "Inglaterra, años 50", "titulo": "MG se hacía conocer|*con récords.*", "tam": 118, "bajada": "Era su forma de hacer publicidad.", "guion": "En esos años, MG se hacía conocer con récords."},
+  {"pulsos": 6, "dibujo": "gota", "dibujo_y": 640, "adelanto": 0.25, "etiqueta": "MG EX181", "titulo": "Para este creó|*una gota con ruedas.*", "tam": 118, "bajada": "El piloto, adelante. El motor, detrás.", "guion": "Para este creó una gota con ruedas."},
+  {"pulsos": 6, "corte": "seguido", "dibujo": "gota", "dibujo_y": 640, "adelanto": 3.6, "fase": 0.3, "etiqueta": "1,5 litros, unos 290 HP", "titulo": "Con un motor|*nacido en la calle.*", "tam": 126, "bajada": "Derivado del MGA, un deportivo de serie.", "guion": "Con un motor derivado de un auto de calle."},
+  {"pulsos": 6, "clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 18, "vel": 1.6, "tono": "frio", "titulo": "Al volante,|*Stirling Moss.*", "tam": 134, "bajada": "Subcampeón de Fórmula 1 en 1956 y 1957.", "guion": "Al volante, Stirling Moss, subcampeón de Fórmula 1."},
+  {"pulsos": 6, "dibujo": "salar", "dibujo_y": 260, "etiqueta": "Bonneville, Estados Unidos", "titulo": "Un desierto|*de sal.*", "tam": 146, "bajada": "El récord a vencer: 327 km/h.", "guion": "En un desierto de sal. El récord a vencer: trescientos veintisiete."},
+  {"pulsos": 8, "corte": "golpe", "clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 0.5, "vel": 2.2, "camara": [0.5, 0.55, 1, 0.5, 0.6, 0.72], "etiqueta": "Kilómetros por hora", "dato": "395", "dato_tam": 430, "cuenta": 4, "legal": "Stirling Moss, MG EX181, 23/08/1957, Bonneville (EE.UU.).\nRécord de velocidad de su clase.", "guion": "Llegó a trescientos noventa y cinco kilómetros por hora."},
+  {"pulsos": 6, "clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 1, "tono": "frio", "etiqueta": "1959", "titulo": "Dos años después,|*410 km/h.*", "bajada": "El mismo auto, con Phil Hill.", "guion": "Dos años después, el mismo auto llegó a cuatrocientos diez."},
+  {"pulsos": 8, "corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que|*ama los autos.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuentes: Motor Sport y Silodrome. Prototipo en pista\ncerrada. En la calle, a la velocidad permitida.\nAsesor en MG Pilar.", "guion": "Mandáselo al que ama los autos."}
+ ]
+}

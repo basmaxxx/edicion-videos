@@ -1,0 +1,14 @@
+{
+ "estilo": "editorial", "genero": "deep", "caida": 8, "portada": 5.6,
+ "copy": "Miralo de cerca: es el MG ZS Hybrid+.\n\n191 HP combinados. 4,9 litros cada 100 km. Y no se enchufa: la batería se recarga sola mientras manejás.\n\nSi estás por Nordelta o zona norte, escribime y lo ves en Pilar.\n\nConsumo combinado según la ficha técnica argentina; el consumo real varía según el uso y la versión. Imágenes de la marca, ilustrativas. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #MGZS #AutosHibridos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"pulsos": 4, "fondo": "noche", "marco": [0, 300, 1080, 600], "foto": "1-entrada/marca/zs-5.jpg", "camara": [0.76, 0.5, 0.52, 0.64, 0.5, 0.50], "tono": "natural", "titulo": "¿Qué auto|*es este?*", "tam": 160, "guion": "¿Qué auto es este?"},
+  {"pulsos": 2, "foto": "1-entrada/marca/zs-1.jpg", "camara": [0.42, 0.4, 0.33, 0.46, 0.46, 0.30], "tono": "natural", "velo": 0.4, "titulo": ""},
+  {"pulsos": 2, "foto": "1-entrada/marca/zs-3.jpg", "camara": [0.60, 0.5, 0.26, 0.64, 0.5, 0.25], "tono": "natural", "velo": 0.4, "titulo": ""},
+  {"pulsos": 5, "corte": "golpe", "marco": [0, 0, 1080, 1010], "foto": "1-entrada/marca/zs-0.jpg", "camara": [0.50, 0.5, 0.602, 0.49, 0.52, 0.575], "tono": "natural", "etiqueta": "Híbrido", "titulo": "MG ZS *Hybrid+*", "tam": 138, "guion": "El MG ZS Hybrid+."},
+  {"pulsos": 5, "clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 12, "etiqueta": "HP combinados", "dato": "191", "dato_tam": 380, "legal": "Potencia combinada según ficha técnica argentina.", "guion": "Ciento noventa y un caballos."},
+  {"pulsos": 5, "foto": "1-entrada/marca/zs-0.jpg", "camara": [0.36, 0.55, 0.31, 0.30, 0.55, 0.30], "tono": "natural", "etiqueta": "Litros cada 100 km", "pos": "arriba", "velo": 0.62, "dato": "4,9", "dato_tam": 340, "legal": "Consumo combinado según ficha técnica. El real varía según el uso.", "guion": "Cuatro coma nueve litros cada cien."},
+  {"pulsos": 4, "clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 6.8, "titulo": "Y no *se enchufa.*", "tam": 150, "guion": "Y no se enchufa."},
+  {"pulsos": 7, "corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Escribime y|*lo ves en Pilar.*", "tam": 134, "accion": "Asesor en MG Pilar", "legal": "Imágenes ilustrativas de la marca.", "guion": "Escribime y lo ves en Pilar."}
+ ]
+}

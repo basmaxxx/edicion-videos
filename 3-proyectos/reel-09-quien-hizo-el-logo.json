@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "piano",
+ "caida": 16,
+ "portada": 2.4,
+ "copy": "El logo de MG no lo hizo un diseñador. Lo dibujó el contador.\n\nEn 1923, MG era Morris Garages: un negocio de venta y servicio de autos en Oxford, Inglaterra. Su gerente, Cecil Kimber, armaba versiones más deportivas de los Morris.\n\nEl contador de la empresa, de apellido Lee, tomó lápiz y regla y encerró las dos letras en un octógono. A Kimber le gustó, y en 1924 ya era marca registrada. Más de cien años después, MG pertenece al grupo chino SAIC y el octógono sigue ahí.\n\nMandáselo a tu contador.\n\nFuentes: MGA Guru y Wikipedia. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAuto #Diseño #Nordelta #ZonaNorte",
+ "escenas": [
+  {"pulsos": 4, "fondo": "papel", "dibujo": "octogono", "dibujo_y": 190, "dibujo_desde": 3.57, "ritmo": 0.42, "titulo": "¿Quién diseñó|el logo de *MG?*", "guion": "¿Quién diseñó el logo de MG?"},
+  {"pulsos": 4, "fondo": "papel", "dibujo": "fachada", "dibujo_y": 330, "adelanto": 0.2, "etiqueta": "Oxford, Inglaterra, 1923", "titulo": "MG quería decir|*Morris Garages.*", "tam": 118, "bajada": "Un negocio de venta y servicio de autos.", "guion": "En 1923, MG era Morris Garages, un negocio de autos en Oxford."},
+  {"pulsos": 4, "fondo": "papel", "dibujo": "clasico", "dibujo_y": 420, "adelanto": 0.2, "etiqueta": "Cecil Kimber, su gerente", "titulo": "Quería autos|*más deportivos.*", "tam": 124, "bajada": "Y transformaba los Morris de serie.", "guion": "Su gerente quería autos más deportivos."},
+  {"pulsos": 4, "fondo": "papel", "dibujo": "octogono", "dibujo_y": 190, "dibujo_desde": 3.57, "ritmo": 0.42, "titulo": "El emblema no lo hizo|un diseñador.", "tam": 112, "guion": "El emblema no lo hizo un diseñador."},
+  {"pulsos": 3, "corte": "golpe", "fondo": "noche", "pos": "centro", "titulo": "Lo hizo *el contador.*", "tam": 140, "guion": "Lo hizo el contador."},
+  {"pulsos": 5, "fondo": "papel", "dibujo": "octogono", "dibujo_y": 190, "dibujo_desde": 3.57, "ritmo": 0.42, "tinta_en": 19.7, "titulo": "Con lápiz, regla|y *dos letras.*", "bajada": "Se llamaba Lee y llevaba las cuentas.", "tam": 120, "guion": "Con lápiz, regla y dos letras. Se llamaba Lee."},
+  {"pulsos": 4, "corte": "seguido", "fondo": "papel", "dibujo": "octogono", "dibujo_y": 190, "dibujo_desde": 3.57, "ritmo": 0.42, "tinta_en": 19.7, "etiqueta": "1 de mayo de 1924", "titulo": "Gustó, y quedó como|*marca registrada.*", "tam": 112, "guion": "Gustó, y en 1924 ya era marca registrada."},
+  {"pulsos": 5, "corte": "seguido", "fondo": "papel", "dibujo": "octogono", "dibujo_y": 190, "dibujo_desde": 3.57, "ritmo": 0.42, "tinta_en": 19.7, "etiqueta": "Hoy", "titulo": "Cien años después,|*sigue en cada MG.*", "tam": 112, "bajada": "La marca hoy es del grupo chino SAIC.", "guion": "Cien años después, sigue en cada MG."},
+  {"pulsos": 5, "corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo|a *tu contador.*", "tam": 128, "accion": "Seguime por más historias de MG", "legal": "Fuentes: MGA Guru y Wikipedia.\nAsesor en MG Pilar. Dibujos ilustrativos.", "guion": "Mandáselo a tu contador."}
+ ]
+}

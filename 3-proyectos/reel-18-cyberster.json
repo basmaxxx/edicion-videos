@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "deep",
+ "variante": 2,
+ "caida": 27,
+ "portada": 2.4,
+ "copy": "¿De dónde salió este descapotable?\n\nEn los años 60, MG hacía el MGB, un descapotable de dos plazas. Décadas después, el equipo de diseño avanzado de la marca, en Londres, volvió a esa idea: capó largo, cabina corta y dos butacas.\n\nEn 2021 mostraron un prototipo en Shanghái: el Cyberster. En 2023 presentaron la versión de producción, con motor eléctrico y puertas que se abren hacia arriba.\n\nMG nació en Inglaterra y hoy pertenece al grupo chino SAIC.\n\n¿Vos lo usarías con la capota abierta o cerrada?\n\nFuentes: Auto Express, Wallpaper y Wikipedia. Dibujos ilustrativos: no muestran el diseño real. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MG #Cyberster #AutosElectricos #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "noche", "dibujo": "biplaza", "dibujo_y": 330, "adelanto": 1.2, "puerta": 0.5, "titulo": "¿De dónde salió|*esta idea?*", "tam": 132, "pulsos": 7, "guion": "¿De dónde salió esta idea?"},
+  {"fondo": "papel", "dibujo": "roadster", "dibujo_y": 460, "adelanto": 0.4, "etiqueta": "Inglaterra, años 60", "titulo": "Todo empezó|*con el MGB.*", "tam": 132, "bajada": "Un descapotable de dos plazas.", "pulsos": 7, "guion": "Todo empezó con el MGB."},
+  {"fondo": "noche", "dibujo": "biplaza", "dibujo_y": 330, "adelanto": 0.2, "etiqueta": "Londres, décadas después", "titulo": "Un equipo de diseño|*volvió a la idea.*", "tam": 114, "bajada": "Capó largo, cabina corta, dos butacas.", "pulsos": 7, "guion": "Un equipo de diseño volvió a la idea."},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 5, "tono": "frio", "etiqueta": "Shanghái, 2021", "titulo": "Mostraron|*un prototipo.*", "tam": 136, "bajada": "Se llamaba Cyberster.", "pulsos": 6, "guion": "Mostraron un prototipo."},
+  {"fondo": "noche", "dibujo": "biplaza", "dibujo_y": 330, "corte": "golpe", "adelanto": 9, "puerta": 0.3, "etiqueta": "2023", "titulo": "Y lo hicieron|*realidad.*", "tam": 136, "bajada": "Eléctrico y con puertas que suben.", "pulsos": 7, "guion": "Y lo hicieron realidad."},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 1, "tono": "frio", "titulo": "Nació inglesa. Hoy es|*de un grupo chino.*", "tam": 112, "bajada": "MG pertenece a SAIC.", "pulsos": 6, "guion": "Nació inglesa. Hoy es de un grupo chino."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "¿Capota abierta|*o cerrada?*", "tam": 128, "accion": "Contame en los comentarios", "legal": "Fuentes: Auto Express, Wallpaper y Wikipedia. El dibujo\nno muestra el diseño real. Asesor en MG Pilar.", "pulsos": 8, "guion": "¿Capota abierta o cerrada?"}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "minimal",
+ "variante": 3,
+ "caida": 29,
+ "portada": 1.8,
+ "copy": "MG ZS Hybrid+: ¿Comfort o Luxury?\n\nLo importante es igual en las dos: motor, ayudas a la conducción y garantía. Cambia el equipamiento.\n\nComfort: pantalla de 10,25 pulgadas, cámara trasera y llantas de 17.\nLuxury: pantalla de 12,3, cámara de 360 grados, llantas de 18, techo panorámico eléctrico, asientos delanteros calefaccionados y butaca del conductor eléctrica.\n\n¿Cuál va con vos? Escribime y te paso los precios por WhatsApp.\n\nEquipamiento según la ficha técnica argentina, puede cambiar sin aviso. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#MGZS #AutosHibridos #MG #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "papel", "dibujo": "suv", "dibujo_y": 420, "adelanto": 1.5, "etiqueta": "MG ZS Hybrid+", "titulo": "¿Comfort|*o Luxury?*", "tam": 150, "pulsos": 5, "guion": "¿Comfort o Luxury?"},
+  {"fondo": "noche", "dibujo": "lista", "dibujo_y": 460, "renglon": 150, "letra": 74, "items": ["Motor híbrido", "Ayudas a la conducción", "Garantía"], "titulo": "Lo importante|*es igual.*", "tam": 126, "pulsos": 6, "guion": "Lo importante es igual."},
+  {"fondo": "papel", "dibujo": "compara", "dibujo_y": 330, "compara": [["Comfort", 10.25, "10,25 pulgadas"], ["Luxury", 12.3, "12,3 pulgadas"]], "etiqueta": "Pantalla", "titulo": "Dos pulgadas *más.*", "tam": 112, "pulsos": 6, "guion": "Dos pulgadas más."},
+  {"fondo": "papel", "dibujo": "compara", "dibujo_y": 330, "forma": "llanta", "compara": [["Comfort", 17, "17 pulgadas"], ["Luxury", 18, "18 pulgadas"]], "etiqueta": "Llantas", "titulo": "Una pulgada *más.*", "tam": 112, "pulsos": 6, "guion": "Una pulgada más."},
+  {"fondo": "noche", "dibujo": "cenital", "dibujo_y": 240, "modo": "camara", "adelanto": 0.6, "etiqueta": "Cámara", "titulo": "Atrás, en Comfort.|*360°, en Luxury.*", "tam": 108, "bajada": "Se ve todo alrededor del auto.", "pulsos": 6, "guion": "Atrás, en Comfort. 360°, en Luxury."},
+  {"fondo": "papel", "corte": "golpe", "dibujo": "lista", "dibujo_y": 420, "renglon": 150, "letra": 60, "items": ["Techo panorámico eléctrico", "Asientos calefaccionados", "Butaca del conductor eléctrica", "Espejos con plegado eléctrico"], "titulo": "Luxury *suma.*", "tam": 126, "pulsos": 8, "guion": "Luxury suma."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "¿Cuál va|*con vos?*", "tam": 128, "accion": "Escribime y te paso los precios", "legal": "Equipamiento según ficha técnica argentina, puede cambiar\nsin aviso. Asientos calefaccionados: los delanteros.\nAsesor en MG Pilar.", "pulsos": 7, "guion": "¿Cuál va con vos?"}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "estilo": "editorial",
+ "genero": "cuerdas",
+ "variante": 3,
+ "caida": 16,
+ "portada": 1.6,
+ "copy": "El de adelante frena de golpe. Vos estabas mirando otra cosa.\n\nPara eso existe el frenado autónomo de emergencia. Un sensor mide la distancia con el auto de adelante. Si te acercás demasiado, primero avisa. Si no reaccionás, frena.\n\nSegún el IIHS, de Estados Unidos, los autos con alerta de colisión y frenado automático tuvieron la mitad de choques por alcance.\n\nNo es magia: es una ayuda. La distancia la seguís poniendo vos.\n\nEl MG ZS Hybrid+ lo trae en sus dos versiones.\n\nFuentes: IIHS y ficha técnica argentina. Puede no evitar todos los choques. Dibujos ilustrativos. Cuenta de un asesor de MG Pilar, no oficial.\n\n#SeguridadVial #MGZS #Panamericana #Nordelta #ZonaNorte",
+ "escenas": [
+  {"fondo": "noche", "dibujo": "cenital", "dibujo_y": 220, "modo": "freno", "adelanto": 1, "ondas": 0, "titulo": "¿Y si el de adelante|*frena de golpe?*", "tam": 112, "pulsos": 5, "guion": "¿Y si el de adelante frena de golpe?"},
+  {"fondo": "noche", "dibujo": "cenital", "dibujo_y": 220, "modo": "freno", "adelanto": 9, "desde": 1.2, "corte": "seguido", "titulo": "Un sensor mide|*la distancia.*", "tam": 128, "bajada": "Con cámara, radar o los dos.", "pulsos": 6, "guion": "Un sensor mide la distancia."},
+  {"fondo": "noche", "dibujo": "volante", "dibujo_y": 290, "adelanto": 0.6, "giro": 5, "titulo": "Primero,|*te avisa.*", "tam": 146, "bajada": "Para que frenes vos.", "pulsos": 5, "guion": "Primero, te avisa."},
+  {"fondo": "noche", "dibujo": "cenital", "dibujo_y": 220, "modo": "freno", "adelanto": 9, "desde": 4, "frena_en": 4.4, "corte": "golpe", "titulo": "Si no reaccionás,|*frena solo.*", "tam": 128, "pulsos": 6, "guion": "Si no reaccionás, frena solo."},
+  {"clip": "2-banco/pexels/transito-lluvia.mp4", "desde": 6, "tono": "frio", "dato": "50%", "dato_tam": 400, "bajada": "menos choques por alcance", "legal": "IIHS (EE.UU.), 2017: autos con alerta de colisión\ny frenado automático.", "guion": "La mitad de choques por alcance.", "pulsos": 7},
+  {"clip": "2-banco/pexels/ruta-aerea.mp4", "desde": 16, "tono": "frio", "titulo": "No es magia:|*es una ayuda.*", "tam": 130, "bajada": "La distancia la ponés vos.", "pulsos": 5, "guion": "No es magia: es una ayuda."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo al que|*maneja pegado.*", "tam": 128, "accion": "El MG ZS Hybrid+ lo trae", "legal": "Fuentes: IIHS y ficha técnica argentina. Puede no evitar\ntodos los choques. Asesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 7, "guion": "Mandáselo al que maneja pegado."}
+ ]
+}

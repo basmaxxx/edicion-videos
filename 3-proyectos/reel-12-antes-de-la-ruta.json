@@ -1,0 +1,18 @@
+{
+ "estilo": "editorial",
+ "genero": "cuerdas",
+ "variante": 1,
+ "caida": 23,
+ "portada": 0.8,
+ "copy": "¿Salís de vacaciones en auto? Antes de cargar las valijas, mirá esto:\n\n1. Cubiertas: presión en las cuatro y en la de auxilio.\n2. Luces: todas, también las de atrás.\n3. Líquidos: aceite, refrigerante, frenos y limpiaparabrisas.\n4. Matafuego y balizas: los pide la Ley de Tránsito.\n5. Papeles: licencia, cédula, seguro, DNI y la revisión técnica al día.\n\nY en el camino, una pausa cada dos horas o cada 200 kilómetros.\n\nMandáselo a quien maneja este verano.\n\nFuentes: Ley 24.449, La Capital y La Gaceta. Los requisitos pueden cambiar según la provincia. Cuenta de un asesor de MG Pilar, no oficial.\n\n#Vacaciones #SeguridadVial #Verano #Nordelta #ZonaNorte",
+ "escenas": [
+  {"clip": "2-banco/pexels/autopista-atardecer.mp4", "desde": 7, "titulo": "¿Salís a la ruta?|*Mirá esto antes.*", "tam": 126, "pulsos": 5, "guion": "¿Salís a la ruta? Mirá esto antes."},
+  {"fondo": "papel", "dibujo": "reloj", "dibujo_y": 280, "adelanto": 0.5, "etiqueta": "1. Cubiertas", "titulo": "Presión en las cuatro|*y en la de auxilio.*", "tam": 108, "bajada": "El valor está en el manual del auto.", "pulsos": 6, "guion": "Presión en las cuatro y en la de auxilio."},
+  {"fondo": "noche", "dibujo": "faro", "dibujo_y": 250, "etiqueta": "2. Luces", "titulo": "Todas.|*También atrás.*", "tam": 136, "bajada": "Pedile a alguien que las mire.", "pulsos": 5, "guion": "Todas. También atrás."},
+  {"fondo": "papel", "dibujo": "lista", "dibujo_y": 420, "renglon": 140, "letra": 78, "items": ["Aceite", "Refrigerante", "Líquido de frenos", "Limpiaparabrisas"], "etiqueta": "3. Líquidos", "titulo": "Cuatro *niveles.*", "tam": 120, "pulsos": 7, "guion": "Cuatro niveles."},
+  {"fondo": "noche", "dibujo": "matafuego", "corte": "golpe", "dibujo_y": 280, "adelanto": 0.4, "etiqueta": "4. Obligatorios", "titulo": "Matafuego|*y balizas.*", "tam": 136, "bajada": "Los pide la Ley de Tránsito.", "pulsos": 6, "guion": "Matafuego y balizas."},
+  {"fondo": "papel", "dibujo": "lista", "dibujo_y": 400, "renglon": 125, "letra": 72, "items": ["Licencia", "Cédula", "Seguro", "DNI", "Revisión técnica"], "etiqueta": "5. Papeles", "titulo": "Todo *al día.*", "tam": 120, "pulsos": 7, "guion": "Todo al día."},
+  {"clip": "2-banco/pexels/ruta-arboles.mp4", "desde": 1, "tono": "calido", "etiqueta": "En el camino", "titulo": "Cada dos horas,|*una pausa.*", "tam": 126, "bajada": "O cada 200 kilómetros.", "pulsos": 6, "guion": "Cada dos horas, una pausa."},
+  {"corte": "fundido", "firma": true, "firma_y": 420, "pos": "centro", "dy": 100, "titulo": "Mandáselo a quien|*maneja este verano.*", "tam": 128, "accion": "Guardalo para el día que salgas", "legal": "Fuentes: Ley 24.449, La Capital y La Gaceta.\nAsesor en MG Pilar. Dibujos ilustrativos.", "pulsos": 7, "guion": "Mandáselo a quien maneja este verano."}
+ ]
+}
