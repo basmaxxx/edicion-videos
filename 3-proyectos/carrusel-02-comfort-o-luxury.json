@@ -1,0 +1,411 @@
+{
+ "laminas": 4,
+ "datos": [
+  "datos/zs-hybrid.json"
+ ],
+ "capas": [
+  {
+   "tipo": "fondo",
+   "lamina": 1,
+   "ocupa": 2,
+   "tono": "estudio"
+  },
+  {
+   "tipo": "dibujo",
+   "lamina": 1,
+   "ocupa": 2,
+   "nombre": "suv",
+   "escala": 1.9,
+   "x": 54,
+   "y": 368,
+   "color": "blanco",
+   "brillo": 0.5
+  },
+  {
+   "tipo": "velo",
+   "lamina": 1,
+   "ocupa": 2,
+   "desde": "arriba",
+   "largo": 0.4,
+   "fuerza": 0.45
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "MG ZS HYBRID+",
+   "y": 150,
+   "tam": 30,
+   "aire": 0.3,
+   "color": "claro"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "¿COMFORT\nO *LUXURY*?",
+   "y": 262,
+   "tam": 88,
+   "aire": 0.1,
+   "color": "blanco",
+   "salto": 1.18
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "DESLIZÁ",
+   "y": 1272,
+   "tam": 24,
+   "aire": 0.4,
+   "ancla": "r",
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 2,
+   "texto": "LAS DOS TRAEN",
+   "y": 150,
+   "tam": 30,
+   "aire": 0.3,
+   "ancla": "r",
+   "color": "claro"
+  },
+  {
+   "tipo": "lista",
+   "lamina": 2,
+   "items": [
+    "191 HP COMBINADOS",
+    "6 AIRBAGS",
+    "CRUCERO ADAPTATIVO",
+    "FRENADO AUTÓNOMO",
+    "6 AÑOS / 120.000 KM DE GARANTÍA"
+   ],
+   "y": 222,
+   "tam": 31,
+   "aire": 0.1,
+   "fuente": "mono",
+   "ancla": "r",
+   "x": 950,
+   "salto": 1.6,
+   "color": "blanco"
+  },
+  {
+   "tipo": "fondo",
+   "lamina": 3,
+   "tono": "negro"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "COMFORT",
+   "y": 190,
+   "tam": 62,
+   "aire": 0.1,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "*LUXURY*",
+   "y": 190,
+   "tam": 62,
+   "aire": 0.1,
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    240,
+    992,
+    240
+   ],
+   "color": "gris",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "PANTALLA",
+   "y": 318,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "10,25\"",
+   "y": 382,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "12,3\"",
+   "y": 382,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    424,
+    992,
+    424
+   ],
+   "color": "pizarra",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "CÁMARA",
+   "y": 478,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "TRASERA",
+   "y": 542,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "360°",
+   "y": 542,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    584,
+    992,
+    584
+   ],
+   "color": "pizarra",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "LLANTAS",
+   "y": 638,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "17\"",
+   "y": 702,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "18\"",
+   "y": 702,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    744,
+    992,
+    744
+   ],
+   "color": "pizarra",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "TECHO PANORÁMICO",
+   "y": 798,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "NO",
+   "y": 862,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "ELÉCTRICO",
+   "y": 862,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    904,
+    992,
+    904
+   ],
+   "color": "pizarra",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "ASIENTOS CALEFACCIONADOS",
+   "y": 958,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "NO",
+   "y": 1022,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "DELANTEROS",
+   "y": 1022,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    1064,
+    992,
+    1064
+   ],
+   "color": "pizarra",
+   "grosor": 1
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "BUTACA DEL CONDUCTOR",
+   "y": 1118,
+   "tam": 26,
+   "aire": 0.14,
+   "color": "gris",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "MANUAL",
+   "y": 1182,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "ELÉCTRICA",
+   "y": 1182,
+   "tam": 48,
+   "aire": 0.05,
+   "color": "blanco",
+   "x": 580
+  },
+  {
+   "tipo": "fondo",
+   "lamina": 4,
+   "tono": "estudio"
+  },
+  {
+   "tipo": "velo",
+   "lamina": 4,
+   "desde": "todo",
+   "fuerza": 0.35
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "¿CUÁL VA\nCON *VOS*?",
+   "y": 520,
+   "tam": 88,
+   "aire": 0.1,
+   "ancla": "m",
+   "color": "blanco",
+   "salto": 1.18
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "Guardalo para compararlas con tiempo.\nPrecios y disponibilidad, por WhatsApp.",
+   "y": 740,
+   "tam": 36,
+   "ancla": "m",
+   "color": "claro",
+   "salto": 1.45
+  },
+  {
+   "tipo": "logo",
+   "lamina": 4,
+   "x": 540,
+   "y": 1010,
+   "tam": 120,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "OSCAR BASMAGI  |  ASESOR EN MG PILAR",
+   "y": 1266,
+   "tam": 22,
+   "aire": 0.2,
+   "ancla": "m",
+   "color": "claro"
+  }
+ ],
+ "texto": "MG ZS Hybrid+: ¿Comfort o Luxury?\n\nEl motor, las ayudas a la conducción y la garantía son iguales. Cambia el equipamiento: pantalla, cámara, llantas, techo y asientos.\n\nGuardalo para compararlas con tiempo. ¿Cuál va con vos? Escribime y te paso los precios por WhatsApp.\n\nEquipamiento según la ficha técnica argentina, puede cambiar sin aviso. Dibujo ilustrativo.\n\nCuenta de un asesor de MG Pilar, no oficial.\n\n#MGZS #AutosHibridos #MG #Nordelta #ZonaNorte"
+}

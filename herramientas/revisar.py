@@ -23,6 +23,7 @@ def licencias(c):
     return out
 
 def revisar(nombre):
+    if (R/'4-para-aprobar'/nombre).is_dir(): from carrusel import listo; return listo(nombre), []
     err, avi = [], []; c = receta(nombre); v = R/'4-para-aprobar'/f'{nombre}.mp4'
     if not v.exists(): return [f'falta {v.name}'], []
     s = subprocess.run([FF, '-hide_banner', '-i', str(v), '-af', 'volumedetect', '-vf', 'blackdetect=d=0.3', '-f', 'null', '-'], capture_output=True, text=True, errors='replace').stderr

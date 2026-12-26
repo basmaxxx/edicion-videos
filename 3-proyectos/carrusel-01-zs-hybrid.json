@@ -1,0 +1,288 @@
+{
+ "laminas": 6,
+ "datos": [
+  "datos/zs-hybrid.json"
+ ],
+ "capas": [
+  {
+   "tipo": "foto",
+   "lamina": 1,
+   "ocupa": 2,
+   "archivo": "1-entrada/marca/zs-0.jpg",
+   "centro": [
+    0.496,
+    0.5
+   ],
+   "ancho": 0.9005,
+   "saturacion": 0.72,
+   "contraste": 1.12,
+   "luz": 0.72
+  },
+  {
+   "tipo": "velo",
+   "lamina": 1,
+   "ocupa": 2,
+   "desde": "arriba",
+   "largo": 0.62,
+   "fuerza": 0.9
+  },
+  {
+   "tipo": "velo",
+   "lamina": 1,
+   "ocupa": 2,
+   "desde": "abajo",
+   "largo": 0.3,
+   "fuerza": 0.8
+  },
+  {
+   "tipo": "logo",
+   "lamina": 1,
+   "x": 134,
+   "y": 134,
+   "tam": 92,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "MG ZS",
+   "y": 310,
+   "tam": 92,
+   "aire": 0.16,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "*HYBRID+*",
+   "y": 384,
+   "tam": 46,
+   "aire": 0.3
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "DESLIZÁ",
+   "y": 1272,
+   "tam": 24,
+   "aire": 0.4,
+   "ancla": "r",
+   "color": "blanco"
+  },
+  {
+   "tipo": "lista",
+   "lamina": 2,
+   "items": [
+    "MOTOR NAFTERO + ELÉCTRICO",
+    "191 HP COMBINADOS",
+    "4,9 L CADA 100 KM",
+    "6 AIRBAGS",
+    "6 AÑOS / 120.000 KM DE GARANTÍA"
+   ],
+   "y": 120,
+   "tam": 31,
+   "aire": 0.1,
+   "fuente": "mono",
+   "ancla": "r",
+   "x": 960,
+   "salto": 1.75,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 2,
+   "texto": "Consumo combinado según la ficha técnica argentina.",
+   "y": 1274,
+   "tam": 26,
+   "ancla": "r",
+   "color": "gris"
+  },
+  {
+   "tipo": "fondo",
+   "lamina": 3,
+   "tono": "negro"
+  },
+  {
+   "tipo": "foto",
+   "lamina": 3,
+   "archivo": "1-entrada/marca/zs-5.jpg",
+   "caja": [
+    0,
+    470,
+    1080,
+    640
+   ],
+   "centro": [
+    0.62,
+    0.5
+   ],
+   "ancho": 0.52,
+   "saturacion": 0.8,
+   "contraste": 1.15,
+   "luz": 0.72,
+   "funde": {
+    "arriba": 130,
+    "abajo": 150
+   }
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "191",
+   "y": 300,
+   "tam": 210,
+   "aire": 0.02,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "HP *COMBINADOS*",
+   "y": 382,
+   "tam": 40,
+   "aire": 0.26
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "Un motor naftero y uno eléctrico que trabajan juntos. De 0 a 100 km/h en 8,7 segundos.",
+   "y": 1186,
+   "tam": 34,
+   "color": "gris",
+   "salto": 1.4
+  },
+  {
+   "tipo": "foto",
+   "lamina": 4,
+   "archivo": "1-entrada/marca/zs-3.jpg",
+   "centro": [
+    0.7,
+    0.5
+   ],
+   "ancho": 1,
+   "saturacion": 0.7,
+   "contraste": 1.1,
+   "luz": 0.74
+  },
+  {
+   "tipo": "velo",
+   "lamina": 4,
+   "desde": "arriba",
+   "largo": 0.5,
+   "fuerza": 0.92
+  },
+  {
+   "tipo": "velo",
+   "lamina": 4,
+   "desde": "abajo",
+   "largo": 0.4,
+   "fuerza": 0.92
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "TODO\nA LA *VISTA*",
+   "y": 190,
+   "tam": 72,
+   "aire": 0.14,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "Tablero digital, pantalla táctil, Android Auto y Apple CarPlay.",
+   "y": 1186,
+   "tam": 34,
+   "color": "claro",
+   "salto": 1.4
+  },
+  {
+   "tipo": "foto",
+   "lamina": 5,
+   "archivo": "1-entrada/marca/zs-1.jpg",
+   "centro": [
+    0.46,
+    0.38
+   ],
+   "ancho": 1,
+   "saturacion": 0.8,
+   "contraste": 1.1,
+   "luz": 0.8
+  },
+  {
+   "tipo": "velo",
+   "lamina": 5,
+   "desde": "arriba",
+   "largo": 0.55,
+   "fuerza": 1
+  },
+  {
+   "tipo": "velo",
+   "lamina": 5,
+   "desde": "abajo",
+   "largo": 0.45,
+   "fuerza": 0.95
+  },
+  {
+   "tipo": "texto",
+   "lamina": 5,
+   "texto": "NO SE\n*ENCHUFA*",
+   "y": 190,
+   "tam": 72,
+   "aire": 0.14,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 5,
+   "texto": "La batería se recarga mientras manejás y cuando frenás. Vos solo cargás nafta.",
+   "y": 1186,
+   "tam": 34,
+   "color": "claro",
+   "salto": 1.4
+  },
+  {
+   "tipo": "fondo",
+   "lamina": 6,
+   "tono": "negro"
+  },
+  {
+   "tipo": "logo",
+   "lamina": 6,
+   "x": 540,
+   "y": 430,
+   "tam": 250,
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "¿LO VEMOS\nEN *PERSONA*?",
+   "y": 720,
+   "tam": 68,
+   "aire": 0.14,
+   "ancla": "m",
+   "color": "blanco"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "Escribime y seguimos por WhatsApp.",
+   "y": 910,
+   "tam": 36,
+   "ancla": "m",
+   "color": "gris"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "OSCAR BASMAGI  |  ASESOR EN MG PILAR",
+   "y": 1266,
+   "tam": 22,
+   "aire": 0.2,
+   "ancla": "m",
+   "color": "gris"
+  }
+ ],
+ "texto": "MG ZS Hybrid+, en detalle.\n\n191 HP combinados entre el motor naftero y el eléctrico. 4,9 litros cada 100 km de consumo combinado. 6 airbags. Garantía de 6 años o 120.000 km. Y no se enchufa.\n\n¿Lo querés ver de cerca? Escribime y te paso precios por WhatsApp.\n\nDatos de la ficha técnica argentina. El consumo real depende del uso.\n\nCuenta de un asesor de MG Pilar, no oficial.\n\n#MGZS #AutosHibridos #MG #Nordelta #ZonaNorte"
+}

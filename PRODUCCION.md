@@ -33,13 +33,21 @@ Marca: asesor de MG Pilar, cuenta personal (no oficial). Público: Nordelta y zo
 - Texto entre y = 250 y y = 1500, lejos del borde derecho.
 - Se pueden crear dibujos nuevos en `herramientas/editorial.py` (función nueva en `DIBUJOS`), de línea fina y genéricos. No imitar el diseño de un auto ni logos.
 
+## Carruseles
+- Referencia que eligió la persona (26/12/2026): una imagen grande y limpia, mucho espacio, mayúsculas espaciadas, listas de datos en letra de máquina con un solo punto rojo, y el auto o el dibujo que sigue de una lámina a la otra. Sin precios, aunque alguna referencia los tuviera.
+- Entre 4 y 6 láminas de 1080x1350. La primera plantea la idea, el medio la explica y la última invita a guardar, mandar o escribir por WhatsApp. Las comparaciones van enteras en una sola lámina, para que se puedan guardar.
+- Se arman con `python herramientas/carrusel.py 3-proyectos/carrusel-XX.json` y se miran todas las láminas en grande antes de mostrarlas. Se aprueban con `aprobar.py`, igual que los videos.
+- En Instagram: subir las láminas juntas y en orden (1, 2, 3…), elegir recorte 4:5 (por defecto las corta cuadradas), texto de `texto.txt` y lugar Nordelta. Mirar que el orden y el recorte estén bien en la vista previa.
+- El concesionario autorizó publicar las fotos de la ficha del ZS (26/12/2026, según el vendedor).
+- Las imágenes que mandó la persona como referencia no se publican ni se recortan: son piezas de otros. El techo panorámico y la cámara 360 son solo de la Luxury.
+
 ## Publicar
 - Se publica desde Chrome, sin la API de Meta. Solo un video concreto que la persona aprobó en esa conversación. También uno que la persona haya aprobado antes, si una tarea programada para ese video lo publica en la fecha registrada en `plan/publicaciones.json`.
 - Antes: mirar `plan/publicaciones.json` para no repetir y correr `python herramientas/revisar.py NOMBRE`. Si el video pasa los 10 MB, subir una copia más liviana.
 - En Instagram: formato 9:16, portada `.jpg`, texto del `.txt` y lugar Nordelta. Revisar la vista previa antes de compartir.
 - Después: abrir la publicación, comprobarla y correr `python herramientas/aprobar.py --publicado NOMBRE ENLACE`.
-- Uno por vez: domingo, martes y jueves a las 20 h (punto de partida: estudio de Buffer, enero de 2026). Cambiarlo cuando haya resultados propios.
-- Instagram web no ofrece programar en esta cuenta. El calendario vive en `plan/publicaciones.json`: se registra con `aprobar.py NOMBRE "FECHA"` y una sola tarea programada publica cada domingo, martes y jueves lo que diga `aprobar.py --toca`. `--calendario` lista lo que viene, `--mover` cambia una fecha y `--quitar` lo baja.
+- Uno por vez: Reels los domingos, martes y jueves, y carruseles los sábados, a las 20 h (punto de partida: estudio de Buffer, enero de 2026). Cambiarlo cuando haya resultados propios.
+- Instagram web no ofrece programar en esta cuenta. El calendario vive en `plan/publicaciones.json`: se registra con `aprobar.py NOMBRE "FECHA"` y una sola tarea programada publica Reels los domingos, martes y jueves, y carruseles los sábados, según lo que diga `aprobar.py --toca`. `--calendario` lista lo que viene, `--mover` cambia una fecha y `--quitar` lo baja.
 - Enero de 2027 está completo. La tanda de los lunes prepara videos para febrero: sugerir el primer domingo, martes o jueves a las 20 h que esté libre después del último de `--calendario`, contando también las fechas ya sugeridas en `plan/semanas/`. No salen hasta que la persona los apruebe. Solo una filmación nueva del ZS justifica proponer un cambio en enero.
 - Un video aprobado no se vuelve a producir: si cambia el archivo, la publicación se frena sola.
 

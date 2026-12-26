@@ -84,6 +84,14 @@ Con `"estilo": "dinamico"` los cortes, golpes y textos caen en el pulso de una p
 
 Modelos: `reel-06` a `reel-10`. Quedan en el código `arcade`, `comic`, `noticiero` y `chat` (`herramientas/estilos.py`), que ya no se usan.
 
+### Carruseles
+
+```powershell
+python herramientas/carrusel.py 3-proyectos/carrusel-02-comfort-o-luxury.json
+```
+
+Las láminas (1080x1350) y el texto quedan en `4-para-aprobar/carrusel-XX/`. La receta tiene `laminas`, `datos` (archivos con las cifras permitidas), `texto` y `capas`, que se pintan en orden sobre un lienzo largo: `fondo` (`estudio`, `negro`, `papel`), `foto`, `velo`, `texto`, `lista`, `logo`, `linea` y `dibujo`. Con `ocupa: 2`, una capa cruza dos láminas. Lo que va entre `*asteriscos*` sale en rojo.
+
 ### Varias versiones de un mismo video
 
 Con `"versiones": {"corta": {}, "larga": {}}` se genera un video por versión. Cada escena puede llevar los cambios de una versión bajo su nombre, por ejemplo `"corta": {"dur": 3}`, o `"corta": false` para sacarla. Cada versión también puede cambiar datos generales, como `voz` o `copy`. 

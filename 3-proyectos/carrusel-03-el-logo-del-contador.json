@@ -1,0 +1,255 @@
+{
+ "laminas": 6,
+ "datos": [
+  "datos/mg-historia.json"
+ ],
+ "capas": [
+  {
+   "tipo": "fondo",
+   "lamina": 1,
+   "ocupa": 6,
+   "tono": "papel"
+  },
+  {
+   "tipo": "logo",
+   "lamina": 1,
+   "x": 1080,
+   "y": 800,
+   "tam": 960,
+   "color": "tinta"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "EL LOGO DE MG LO DIBUJÓ",
+   "y": 130,
+   "tam": 30,
+   "aire": 0.2,
+   "color": "tinta"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 1,
+   "texto": "EL *CONTADOR*",
+   "y": 222,
+   "tam": 82,
+   "aire": 0.08,
+   "color": "tinta"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 2,
+   "texto": "NO UN DISEÑADOR.\nNO UNA AGENCIA.",
+   "y": 130,
+   "tam": 42,
+   "aire": 0.14,
+   "color": "tinta",
+   "ancla": "r"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "OXFORD, INGLATERRA",
+   "y": 150,
+   "tam": 28,
+   "aire": 0.24,
+   "color": "grafito",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "*M*ORRIS\n*G*ARAGES",
+   "y": 290,
+   "tam": 118,
+   "aire": 0.06,
+   "color": "tinta",
+   "salto": 1.12
+  },
+  {
+   "tipo": "linea",
+   "lamina": 3,
+   "puntos": [
+    88,
+    500,
+    992,
+    500
+   ],
+   "color": "tinta",
+   "grosor": 2
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "Un negocio que vendía y reparaba autos. Su gerente, Cecil Kimber, quería hacerlos más livianos y deportivos. De esas iniciales sale MG.",
+   "y": 578,
+   "tam": 38,
+   "color": "tinta",
+   "salto": 1.5
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "LÁPIZ Y REGLA",
+   "y": 150,
+   "tam": 28,
+   "aire": 0.24,
+   "color": "grafito",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "1923",
+   "y": 420,
+   "tam": 250,
+   "aire": -0.01,
+   "color": "tinta"
+  },
+  {
+   "tipo": "linea",
+   "lamina": 4,
+   "puntos": [
+    88,
+    500,
+    992,
+    500
+   ],
+   "color": "tinta",
+   "grosor": 2
+  },
+  {
+   "tipo": "texto",
+   "lamina": 4,
+   "texto": "Lee, el contador de la empresa, dibujó las dos letras adentro de un octógono. A Kimber le gustó y quedó.",
+   "y": 578,
+   "tam": 38,
+   "color": "tinta",
+   "salto": 1.5
+  },
+  {
+   "tipo": "texto",
+   "lamina": 5,
+   "texto": "MARCA REGISTRADA",
+   "y": 150,
+   "tam": 28,
+   "aire": 0.24,
+   "color": "grafito",
+   "fuente": "mono"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 5,
+   "texto": "*1924*",
+   "y": 420,
+   "tam": 250,
+   "aire": -0.01,
+   "color": "tinta"
+  },
+  {
+   "tipo": "linea",
+   "lamina": 5,
+   "puntos": [
+    88,
+    500,
+    992,
+    500
+   ],
+   "color": "tinta",
+   "grosor": 2
+  },
+  {
+   "tipo": "texto",
+   "lamina": 5,
+   "texto": "El octógono se registró ese año. Hoy MG es del grupo chino SAIC y lo sigue llevando adelante.",
+   "y": 578,
+   "tam": 38,
+   "color": "tinta",
+   "salto": 1.5
+  },
+  {
+   "tipo": "velo",
+   "lamina": 6,
+   "desde": "todo",
+   "fuerza": 1,
+   "color": "granate"
+  },
+  {
+   "tipo": "logo",
+   "lamina": 6,
+   "x": 540,
+   "y": 420,
+   "tam": 300,
+   "color": "claro"
+  },
+  {
+   "tipo": "dibujo",
+   "lamina": 3,
+   "nombre": "fachada",
+   "escala": 0.92,
+   "x": 43,
+   "y": 740,
+   "color": "tinta",
+   "grosor": 1.2
+  },
+  {
+   "tipo": "texto",
+   "lamina": 3,
+   "texto": "MORRIS GARAGES",
+   "y": 962,
+   "tam": 42,
+   "aire": 0.14,
+   "ancla": "m",
+   "color": "tinta",
+   "fuente": "serif"
+  },
+  {
+   "tipo": "logo",
+   "lamina": 4,
+   "x": 540,
+   "y": 1030,
+   "tam": 460,
+   "trazo": 3,
+   "color": "tinta"
+  },
+  {
+   "tipo": "logo",
+   "lamina": 5,
+   "x": 540,
+   "y": 1030,
+   "tam": 460,
+   "color": "tinta"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "MANDÁSELO\nA TU CONTADOR",
+   "y": 760,
+   "tam": 70,
+   "aire": 0.12,
+   "ancla": "m",
+   "color": "claro",
+   "salto": 1.25
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "Fuentes: MGA Guru y Wikipedia (MG Cars).",
+   "y": 1200,
+   "tam": 24,
+   "ancla": "m",
+   "color": "claro"
+  },
+  {
+   "tipo": "texto",
+   "lamina": 6,
+   "texto": "OSCAR BASMAGI  |  ASESOR EN MG PILAR",
+   "y": 1266,
+   "tam": 22,
+   "aire": 0.2,
+   "ancla": "m",
+   "color": "claro"
+  }
+ ],
+ "texto": "El logo de MG no lo hizo un diseñador ni una agencia. Lo dibujó el contador.\n\nMorris Garages era un negocio de autos de Oxford. En 1923, Lee, el contador, dibujó las iniciales adentro de un octógono, con lápiz y regla. En 1924 quedó como marca registrada.\n\nMandáselo a tu contador.\n\nFuentes: MGA Guru (la historia del dibujo) y Wikipedia (MG Cars).\n\nCuenta de un asesor de MG Pilar, no oficial.\n\n#MG #HistoriaDelAutomovil #Diseño #Nordelta #ZonaNorte"
+}

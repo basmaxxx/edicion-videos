@@ -1,4 +1,4 @@
-"""Aprueba videos para que se publiquen solos. Lo usa la persona, o Claude solo cuando la persona aprobó ese video y esa fecha.
+"""Aprueba videos y carruseles para que se publiquen solos. Lo usa la persona, o Claude solo cuando la persona aprobó ese video y esa fecha.
   python herramientas/aprobar.py                                    muestra lo pendiente y pregunta uno por uno
   python herramientas/aprobar.py NOMBRE "2027-01-05 19:30"          aprueba uno
   python herramientas/aprobar.py --quitar NOMBRE                    anula una aprobación
@@ -18,6 +18,7 @@ def guardar(d):
 def huella(nombre):
     """Identifica el video y el texto exactos que se aprobaron."""
     b = R/'4-para-aprobar'/nombre
+    if b.is_dir(): return hashlib.sha256(b'|'.join(p.name.encode()+p.read_bytes() for p in sorted(b.iterdir()))).hexdigest()   # carrusel
     return hashlib.sha256(b.with_name(nombre+'.mp4').read_bytes()+b'|'+b.with_name(nombre+'.txt').read_bytes()).hexdigest()
 
 def cerca(d, nombre, f): return any(abs(datetime.fromisoformat(x['fecha'])-f) < timedelta(hours=3) for n, x in d.items() if n != nombre and x['estado'] == 'aprobado')
@@ -45,6 +46,7 @@ def mover(nombre, fecha):
     d[nombre]['fecha'] = f.isoformat(timespec='minutes'); guardar(d); print(f'Movido: {nombre}, sale el {f:%d/%m a las %H:%M}')
 
 def problemas(nombre):
+    if (R/'4-para-aprobar'/nombre).is_dir(): from carrusel import listo; return listo(nombre)
     e, _ = revisar(nombre); return e+licencias(receta(nombre))
 
 def aprobar(nombre, fecha):
@@ -63,7 +65,9 @@ def publicado(nombre, enlace):
     t = datetime.now()
     d[nombre] = {**d.get(nombre, {}), 'estado': 'publicado', 'fecha': t.isoformat(timespec='minutes'), 'huella': huella(nombre), 'publicado_el': t.isoformat(timespec='seconds'), 'via': 'Chrome', 'enlace': enlace}
     guardar(d)
-    for s in ('.mp4', '.jpg', '.txt'): shutil.copy2(R/'4-para-aprobar'/(nombre+s), R/'5-publicado')
+    if (R/'4-para-aprobar'/nombre).is_dir(): shutil.copytree(R/'4-para-aprobar'/nombre, R/'5-publicado'/nombre, dirs_exist_ok=True)
+    else:
+        for s in ('.mp4', '.jpg', '.txt'): shutil.copy2(R/'4-para-aprobar'/(nombre+s), R/'5-publicado')
     p = R/'plan/temas.csv'
     if p.exists(): p.write_bytes(p.read_bytes().replace(f'producido,{nombre}'.encode(), f'publicado,{nombre}'.encode()))
     print('Registrado:', nombre)
