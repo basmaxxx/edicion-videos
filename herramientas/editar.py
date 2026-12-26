@@ -94,7 +94,7 @@ def main(p):
     for v in c.get('versiones') or [None]: producir(version(c, v) if v else c, p.stem+(f'-{v}' if v else ''))
 
 def producir(c, nombre):
-    es = c['escenas']; din = c.get('estilo') == 'dinamico'
+    es = c['escenas']; din = c.get('estilo')
     faltan = [f for f in [c.get('musica'), c.get('voz'), *(e.get('clip') for e in es), *('1-entrada/marca/logo-mg.png' for e in es if e.get('logo'))] if f and not (R/f).exists()]
     if faltan: sys.exit('Faltan archivos: '+', '.join(faltan))
     if din: return dinamico.producir(c, nombre, R, FF)

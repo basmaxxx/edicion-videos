@@ -11,13 +11,13 @@ def receta(nombre):
             c = json.loads(p.read_text(encoding='utf-8')); v = nombre[len(p.stem)+1:]
             if c.get('versiones') and v not in c['versiones'] or v and not c.get('versiones'): continue
             c = version(c, v) if v else c
-            return normalizar(c) if c.get('estilo') == 'dinamico' else c
+            return normalizar(c) if c.get('estilo') else c
     raise SystemExit(f'{nombre}: no encuentro su receta')
 
 def licencias(c):
     with open(R/'2-banco/fuentes.csv', encoding='utf-8') as h: est = {f['archivo']: f['estado'] for f in csv.DictReader(h)}
     out = []
-    for f in {*filter(None, [c.get('musica')]), *(e['clip'] for e in c['escenas'] if e.get('clip')), *(LOGO for e in c['escenas'] if e.get('logo'))}:   # sin 'musica' suena la pista propia
+    for f in {*filter(None, [c.get('musica')]), *(e[k] for e in c['escenas'] for k in ('clip', 'foto') if e.get(k)), *(LOGO for e in c['escenas'] if e.get('logo') or e.get('firma') or e.get('dibujo') == 'octogono')}:   # sin 'musica' suena la pista propia
         e = est.get(Path(f).name) or ('apto' if f.startswith('1-entrada/videos/') else 'sin registrar en fuentes.csv')
         if e != 'apto': out.append(f'{Path(f).name}: {e}')
     return out
@@ -48,7 +48,7 @@ def revisar(nombre):
     if nums-ok: err.append('números sin respaldo en datos/: '+', '.join(sorted(nums-ok)))
     for i, e in enumerate(c['escenas'], 1):
         libre = e['dur']-CRUCE
-        if c.get('estilo') == 'dinamico':                # la frase puede seguir hasta la próxima escena con guion
+        if c.get('estilo'):                # la frase puede seguir hasta la próxima escena con guion
             sig = next((j for j in range(i, len(c['escenas'])) if c['escenas'][j].get('guion')), len(c['escenas'])); libre = sum(x['dur'] for x in c['escenas'][i-1:sig])
         w = len(e.get('guion', '').split())/libre
         if w > 3: avi.append(f'escena {i}: el guion va a {w:.1f} palabras por segundo')

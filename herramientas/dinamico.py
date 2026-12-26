@@ -14,9 +14,13 @@ sale = lambda x: 1-(1-max(0, min(1, x)))**3
 
 def limpio(s): return re.sub(r'[*|_ ]+', ' ', s or '').strip()
 
+def pulso_de(c): return ritmo.PULSOS[c['genero']] if c.get('genero') else c.get('pulso', 14)     # cuadros por pulso: depende de la música
+
 def normalizar(c):
     """Agrega a cada escena su duración y sus textos planos, para el control de calidad y el guion."""
-    es = [{**e, 'dur': e['pulsos']*PULSO/FPS, 'texto': limpio(e.get('texto'))} for e in c['escenas']]
+    import editorial, estilos
+    leer = {'dinamico': lambda e: limpio(e.get('texto')), 'editorial': editorial.plano}.get(c['estilo'], estilos.plano)
+    es = [{**e, 'dur': e['pulsos']*pulso_de(c)/FPS, 'texto': leer(e)} for e in c['escenas']]
     return {**c, 'escenas': es}
 
 @lru_cache
@@ -342,34 +346,45 @@ def cuadro(im, e, k, n, ini, ctx):
     return im
 
 def escena(a):
-    i, e, n, ini, cuenta, raiz, ff, tmp = a; out = Path(tmp)/f'{i}.mp4'; ctx = {'cuenta': cuenta}
-    if e.get('texto'): ctx['texto'] = disponer(e)
-    if e.get('logo'): ctx['logo'] = Image.open(raiz/LOGO)
+    global PULSO
+    i, e, n, ini, cuenta, raiz, ff, tmp, estilo, PULSO = a; out = Path(tmp)/f'{i}.mp4'; ctx = {'cuenta': cuenta}
+    if estilo == 'editorial':
+        import editorial
+        cuadros = editorial.cuadros(e, n, ini == 0, PULSO, raiz, ff)
+    elif estilo != 'dinamico':
+        import estilos
+        cuadros = (estilos.ESTILOS[estilo](e, k, n, ini == 0, PULSO, raiz) for k in range(n))
+    elif e.get('texto'): ctx['texto'] = disponer(e)
+    if estilo == 'dinamico':
+        if e.get('logo'): ctx['logo'] = Image.open(raiz/LOGO)
+        cuadros = (cuadro(im, e, k, n, ini, ctx) for k, im in enumerate(fondos(e, n, raiz, ff)))
     p = subprocess.Popen([ff, '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264',
                           '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', str(out)], stdin=subprocess.PIPE)
-    for k, im in enumerate(fondos(e, n, raiz, ff)): p.stdin.write(cuadro(im, e, k, n, ini, ctx).tobytes())
+    for im in cuadros: p.stdin.write(im.tobytes())
     p.stdin.close()
     if p.wait(): raise RuntimeError(f'FFmpeg falló en la escena {i}')
     return out
 
 def producir(c, nombre, raiz, ff):
-    es = [dict(e) for e in c['escenas']]; seg = PULSO/FPS; ini = [sum(e['pulsos'] for e in es[:i]) for i in range(len(es))]; tot = ini[-1]+es[-1]['pulsos']
+    es = [dict(e) for e in c['escenas']]; PUL, estilo = pulso_de(c), c['estilo']; seg = PUL/FPS; ini = [sum(e['pulsos'] for e in es[:i]) for i in range(len(es))]; tot = ini[-1]+es[-1]['pulsos']
     for a, b in zip(es, es[1:]): a['_sale'] = b.get('corte', 'zoom')
     ct = [i for i, e in enumerate(es) if e.get('contador')]; largo = sum(es[i]['pulsos'] for i in ct) or 1; ac = 0; cuentas = {}
     for i in ct: cuentas[i] = (ac/largo, (ac+es[i]['pulsos'])/largo); ac += es[i]['pulsos']
+    for i, e in enumerate(es): e['_previos'] = [x['mensaje'] for x in es[:i] if x.get('mensaje')]; e['_t0'] = ini[i]*seg; e['_ultima'] = i == len(es)-1
     out = raiz/'4-para-aprobar'/f'{nombre}.mp4'; out.parent.mkdir(exist_ok=True); dur = tot*seg
     with tempfile.TemporaryDirectory() as tmp:
-        with ProcessPoolExecutor(8) as ex: vs = list(ex.map(escena, [(i, e, round(e['pulsos']*PULSO), ini[i], cuentas.get(i), raiz, ff, tmp) for i, e in enumerate(es)]))
+        with ProcessPoolExecutor(8) as ex: vs = list(ex.map(escena, [(i, e, round(e['pulsos']*PUL), ini[i], cuentas.get(i), raiz, ff, tmp, estilo, PUL) for i, e in enumerate(es)]))
         lista = Path(tmp)/'lista.txt'; lista.write_text(''.join(f"file '{v.as_posix()}'\n" for v in vs)); mus = raiz/c['musica'] if c.get('musica') else Path(tmp)/'ritmo.wav'
         if not c.get('musica'):
-            ritmo.pista(mus, tot, seg, c.get('caida'), [p for p, e in zip(ini, es) if p and e.get('corte', 'zoom') != 'golpe'], [p for p, e in zip(ini, es) if e.get('corte') == 'golpe'],
-                        [p+e['sacude'] for p, e in zip(ini, es) if e.get('fondo') in ('tanque', 'segundos') and 'sacude' in e])
+            ritmo.pista(mus, tot, seg, c.get('caida'), [p for p, e in zip(ini, es) if p and e.get('corte', 'nada' if estilo in ('chat', 'editorial') else 'zoom') not in ('golpe', 'nada', 'seguido', 'fundido')], [p for p, e in zip(ini, es) if e.get('corte') == 'golpe'],
+                        [p+e['sacude'] for p, e in zip(ini, es) if e.get('fondo') in ('tanque', 'segundos') and 'sacude' in e], c.get('genero', 'electro'),
+                        [p+x for p, e in zip(ini, es) for x in e.get('avisos', [0 if e['mensaje']['de'] == 'yo' or not p else e.get('escribe', .7)] if e.get('mensaje') else [])], c.get('variante', 0))
         ent = ['-f', 'concat', '-safe', '0', '-i', lista, '-i', mus]; fc = '[1:a]loudnorm=I=-14:TP=-1.5[a]'
         if c.get('voz'):
             ent += ['-i', raiz/c['voz']]
             fc = (f'[2:a]highpass=f=80,acompressor,apad,atrim=0:{dur},asplit[v1][v2];[1:a]volume=.7[m];[m][v1]sidechaincompress=threshold=0.03:ratio=8:release=300[m2];'
                   '[m2][v2]amix=normalize=0,loudnorm=I=-14:TP=-1.5[a]')
-        subprocess.run([str(x) for x in (ff, '-v', 'error', '-y', *ent, '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-t', dur, '-c:v', 'libx264', '-preset', 'fast', '-crf', 18,
+        subprocess.run([str(x) for x in (ff, '-v', 'error', '-y', *ent, '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-t', dur, '-c:v', 'libx264', *(['-preset', 'medium', '-crf', 18, '-maxrate', f'{int(68000/dur)}k', '-bufsize', f'{int(110000/dur)}k'] if estilo == 'editorial' else ['-preset', 'fast', '-crf', 18]),
                         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', 48000, '-b:a', '192k', '-movflags', '+faststart', out)], check=True)
     subprocess.run([ff, '-v', 'error', '-y', '-ss', str(c.get('portada', 1)), '-i', str(out), '-frames:v', '1', '-q:v', '2', str(out.with_suffix('.jpg'))], check=True)
     if c.get('copy'): out.with_suffix('.txt').write_text(c['copy'], encoding='utf-8')
